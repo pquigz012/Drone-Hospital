@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var IMG = 'assets/images/shop/';
-  var V = '?v=20261128a';   // change this when a photo is replaced, so browsers load the new one
+  var V = '?v=20261128c';   // change this when a photo is replaced, so browsers load the new one
   var P = [
     { id: 'a1', anchor: 'bundle', cat: 'Drones', name: 'Antigravity A1', sub: '8K 360 drone, Essential Bundle', price: 1450, was: 1650, cond: 'New', tag: 'Holiday deal',
       img: IMG + 'a1-hero.jpg', gallery: ['a1-hero.jpg', 'a1-trio.jpg', 'a1-bundle.jpg', 'a1-grip.jpg', 'a1-goggles.jpg', 'a1-flying.jpg'],
@@ -23,12 +23,12 @@
       opts: [['mini3', 'Mini 3 with RC-N1', 419]],
       notes: ['Unopened, DJI warranty', 'Vertical shooting for Reels and TikTok'] },
     { id: 'neo', anchor: 'item-neo', cat: 'Drones', name: 'DJI Neo', sub: 'Three-Battery Combo', price: 249, cond: 'New', tag: 'New · Sealed',
-      img: 'assets/images/shop/new/neo-placeholder.jpg', gallery: ['new/neo-placeholder.jpg'],
+      img: 'assets/images/shop/new/neo.jpg', gallery: ['new/neo.jpg', 'new/neo-combo.jpg', 'new/neo-box.jpg'],
       fits: [], blurb: 'Brand new and sealed from DJI. Takes off from your hand and follows you. No controller needed, fly it from your phone.',
-      stats: [['135 g', 'Smallest DJI drone'], ['4K', 'Video'], ['3', 'Batteries'], ['Palm', 'Takeoff and landing']],
-      inbox: ['DJI Neo', '3 flight batteries', 'Two-way charging hub', 'Propeller guards', 'Spare propellers'],
+      stats: [['135 g', 'Smallest DJI drone'], ['4K', 'Video'], ['54 min', 'Flight, 3 batteries'], ['Palm', 'Takeoff and landing']],
+      inbox: ['DJI Neo', '3 flight batteries', 'Two-way charging hub', 'Propeller guards (pair)', 'Spare propellers (pair) and 4 screws', 'Gimbal protector', 'USB-C to USB-C cable', 'Screwdriver'],
       opts: [['neo', 'Neo Three-Battery Combo', 249]],
-      notes: ['Unopened, DJI warranty', 'Works without a controller'] },
+      notes: ['Unopened, DJI warranty', 'Works without a controller', 'Wall charger not included (any USB-C charger works; DJI suggests 65 W)'] },
     { id: 'rc2', anchor: 'item-rc2', cat: 'Controllers', name: 'DJI RC 2 Controller', price: 399, cond: 'Used', img: IMG + 'used/rc2.jpg',
       fits: ['Mini 4 Pro', 'Air 3', 'Air 3S', 'Neo'], blurb: 'Built-in screen. No phone needed.', opts: [['rc2', 'RC 2', 399]] },
     { id: 'rc-n', anchor: 'item-rc-n', cat: 'Controllers', name: 'DJI RC-N Controller', price: 145, cond: 'Used', img: IMG + 'used/rc-n.jpg',
