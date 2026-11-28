@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var IMG = 'assets/images/shop/';
-  var V = '?v=20261125g';   // change this when a photo is replaced, so browsers load the new one
+  var V = '?v=20261128a';   // change this when a photo is replaced, so browsers load the new one
   var P = [
     { id: 'a1', anchor: 'bundle', cat: 'Drones', name: 'Antigravity A1', sub: '8K 360 drone, Essential Bundle', price: 1450, was: 1650, cond: 'New', tag: 'Holiday deal',
       img: IMG + 'a1-hero.jpg', gallery: ['a1-hero.jpg', 'a1-trio.jpg', 'a1-bundle.jpg', 'a1-grip.jpg', 'a1-goggles.jpg', 'a1-flying.jpg'],
@@ -15,6 +15,20 @@
             ['case', 'Drone case'], ['bag', 'Sling bag'], ['pad', 'Landing pad'], ['vbatt', 'Goggle battery'], ['lens', 'Lens kit'], ['sd', '256 GB card']],
       opts: [['a1', 'Essential Bundle', 1450]],
       notes: ['14-day returns, unopened', 'Antigravity warranty, we help with claims'] },
+    { id: 'mini3', anchor: 'item-mini3', cat: 'Drones', name: 'DJI Mini 3', sub: 'With the RC-N1 controller', price: 419, cond: 'New', tag: 'New · Sealed',
+      img: 'assets/images/shop/new/mini3.jpg', gallery: ['new/mini3.jpg', 'new/mini3-folded.jpg', 'new/mini3-box.jpg'],
+      fits: [], blurb: 'Brand new and sealed from DJI. A great first drone: light, folds small, shoots 4K.',
+      stats: [['4K HDR', 'Video'], ['38 min', 'Per battery'], ['<249 g', 'Folds small'], ['10 km', 'Video link']],
+      inbox: ['DJI Mini 3', 'RC-N1 controller', '1 flight battery', 'Spare propellers (pair)', 'Gimbal protector', '3 controller cables (USB-C, Lightning, Micro-USB)', 'USB-C to USB-C cable', 'Screwdriver and 6 spare screws'],
+      opts: [['mini3', 'Mini 3 with RC-N1', 419]],
+      notes: ['Unopened, DJI warranty', 'Vertical shooting for Reels and TikTok'] },
+    { id: 'neo', anchor: 'item-neo', cat: 'Drones', name: 'DJI Neo', sub: 'Three-Battery Combo', price: 249, cond: 'New', tag: 'New · Sealed',
+      img: 'assets/images/shop/new/neo-placeholder.jpg', gallery: ['new/neo-placeholder.jpg'],
+      fits: [], blurb: 'Brand new and sealed from DJI. Takes off from your hand and follows you. No controller needed, fly it from your phone.',
+      stats: [['135 g', 'Smallest DJI drone'], ['4K', 'Video'], ['3', 'Batteries'], ['Palm', 'Takeoff and landing']],
+      inbox: ['DJI Neo', '3 flight batteries', 'Two-way charging hub', 'Propeller guards', 'Spare propellers'],
+      opts: [['neo', 'Neo Three-Battery Combo', 249]],
+      notes: ['Unopened, DJI warranty', 'Works without a controller'] },
     { id: 'rc2', anchor: 'item-rc2', cat: 'Controllers', name: 'DJI RC 2 Controller', price: 399, cond: 'Used', img: IMG + 'used/rc2.jpg',
       fits: ['Mini 4 Pro', 'Air 3', 'Air 3S', 'Neo'], blurb: 'Built-in screen. No phone needed.', opts: [['rc2', 'RC 2', 399]] },
     { id: 'rc-n', anchor: 'item-rc-n', cat: 'Controllers', name: 'DJI RC-N Controller', price: 145, cond: 'Used', img: IMG + 'used/rc-n.jpg',
@@ -57,6 +71,7 @@
       '<span class="card-ph"><img src="' + p.img + V + '" alt="" loading="lazy"></span>' +
       '<span class="card-tx"><span class="card-tag' + (p.cond === 'New' ? ' new' : '') + '">' + (p.tag || p.cond) + '</span>' +
       '<span class="card-name">' + esc(p.name) + '</span>' +
+      (p.sub && p.cat === 'Drones' && p.id !== 'a1' ? '<span class="card-sub">' + esc(p.sub) + '</span>' : '') +
       '<span class="card-price">' + priceLabel(p) + (p.was ? ' <s>' + money(p.was) + '</s>' : '') + '</span></span>' +
       '<span class="card-more" aria-hidden="true">Details <i>&rsaquo;</i></span></button>';
   }
@@ -70,7 +85,13 @@
         P.filter(function (p) { return p.cat === c; }).map(card).join('') + '</div></div>';
     }).join('');
   } else {
-    grid.innerHTML = P.filter(function (p) { return !grid.hasAttribute('data-skip-a1') || p.id !== 'a1'; }).map(card).join('');
+    var dgrid = document.getElementById('drone-grid');
+    var isDrone = function (p) { return p.cat === 'Drones'; };
+    if (dgrid) dgrid.innerHTML = P.filter(function (p) { return isDrone(p) && p.id !== 'a1'; }).map(card).join('');
+    grid.innerHTML = P.filter(function (p) {
+      if (dgrid && isDrone(p)) return false;
+      return !grid.hasAttribute('data-skip-a1') || p.id !== 'a1';
+    }).map(card).join('');
   }
 
   // Detail content
@@ -87,6 +108,7 @@
     var box = p.box ? '<div class="d-lbl">In the box</div><div class="d-box">' + p.box.map(function (b) {
       return '<figure><img src="' + IMG + 'box/' + b[0] + '.jpg' + V + '" alt="" loading="lazy"><figcaption>' + b[1] + '</figcaption></figure>';
     }).join('') + '</div>' : '';
+    var inbox = p.inbox ? '<div class="d-lbl">In the box</div><ul class="d-inbox">' + p.inbox.map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' : '';
     var notes = p.notes ? '<ul class="d-notes">' + p.notes.map(function (n) { return '<li>' + n + '</li>'; }).join('') + '</ul>' : '';
     return '<div class="d-wrap" data-id="' + p.id + '">' +
       '<button type="button" class="d-x" aria-label="Close">&times;</button>' +
@@ -94,7 +116,7 @@
       '<div class="d-info"><span class="card-tag' + (p.cond === 'New' ? ' new' : '') + '">' + p.cond + ' · In stock</span>' +
       '<h3 class="d-name">' + esc(p.name) + '</h3>' + (p.sub ? '<p class="d-sub">' + esc(p.sub) + '</p>' : '') +
       '<div class="d-price"><b>' + money(p.opts[0][2]) + '</b>' + (p.was ? ' <s>' + money(p.was) + '</s> <em>Save ' + money(p.was - p.price) + '</em>' : '') + '</div>' +
-      '<p class="d-blurb">' + esc(p.blurb) + '</p>' + stats + opts + fits +
+      '<p class="d-blurb">' + esc(p.blurb) + '</p>' + stats + inbox + opts + fits +
       '<button type="button" class="btn d-go">Reserve it</button>' +
       '<p class="d-fine">Nothing to pay now. Pick up at the shop.</p>' + notes + '</div>' + box + '</div>';
   }
@@ -189,7 +211,7 @@
       var f = b.getAttribute('data-f');
       document.querySelectorAll('.chips button').forEach(function (o) { o.classList.toggle('on', o === b); });
       if (mode === 'inline' && openCard) close();
-      document.querySelectorAll('.card').forEach(function (c) {
+      document.querySelectorAll('#grid .card').forEach(function (c) {
         var fits = c.getAttribute('data-fits').split('|');
         c.hidden = !(f === 'all' || fits.indexOf(f) >= 0 || (f === 'A1' && c.getAttribute('data-id') === 'a1'));
       });
