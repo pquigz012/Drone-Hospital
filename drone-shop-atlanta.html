@@ -130,6 +130,20 @@ s{color:#8a93a6;font-weight:500}
 .drawer .d-info{padding-right:0}
 .drawer .d-box{grid-template-columns:repeat(4,1fr)}
 .drawer .d-x{top:-14px;right:-10px}
+/* WARD stock (2026-12-04): sold out = Coming soon (greyed out). The page never says how many are left. */
+.card.soon{background:#f4f5f7;border-color:#e4e7ec}
+.card.soon .card-ph{background:#f4f5f7}
+.card.soon img{filter:grayscale(1);opacity:.5}
+.card.soon .card-name,.card.soon .card-price,.card.soon .card-sub,.card.soon .card-more{color:#8a93a3}
+.card.soon:hover,.card.soon:focus-visible{transform:none;box-shadow:none;border-color:#c9ced6}
+.card-tag.soon,.feature.soon .card-tag{color:#4b5565;background:#e2e6ec}
+.d-opt small{display:block;font-size:13px;font-weight:700;color:var(--red);margin-top:3px}
+.d-opt.soon{cursor:not-allowed;color:#8a93a3;background:#f4f5f7}
+.d-opt.soon small{color:#5b6575}
+.d-go[disabled]{background:#c9ced6;color:#fff;cursor:not-allowed}
+.d-fine a{color:inherit}
+.feature.soon img{filter:grayscale(1);opacity:.55}
+.feature.soon .fp{color:#8a93a3}
 /* order */
 .order-sec{padding:110px 0}
 .order-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:start}
@@ -976,7 +990,18 @@ nav .mnav-btn span{background:#e8eaf0!important}
   ]
 }
 </script>
-<script src="assets/js/shop-new.js?v=20261128d" defer></script>
+<!-- WARD listings markup: written by tools/shop_sync.py from assets/js/shop-listings.js -->
+<!-- /WARD listings markup -->
+<script>
+/* WARD's stock files change whenever something sells, so they load fresh each minute (everything else stays cached),
+   then the shop script. All three in this order. */
+(function () {
+  var m = Math.floor(Date.now() / 60000);
+  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261204a'].forEach(function (src) {
+    var t = document.createElement('script'); t.src = src; t.async = false; document.body.appendChild(t);
+  });
+})();
+</script>
 <script src="assets/js/shop-xmas.js?v=20261125c" defer></script>
 <script src="/assets/js/mobile-nav.js?v=20261119c" defer></script>
 </body>

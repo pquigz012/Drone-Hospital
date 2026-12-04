@@ -55,6 +55,24 @@
       fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'], blurb: 'The rubber mounts that keep the camera steady. Left and right pair.',
       opts: [['gimbal-dampers', 'Pair', 15]] }
   ];
+  // WARD, the shop assistant (2026-12-04): items he listed from bulk orders (shop-listings.js) and which items are sold
+  // out (shop-stock.js). He writes both files when the owner tells him about a sale or an order. The page never says
+  // how many are left (owner: "do not show last one").
+  var STOCK = window.PQ_STOCK || {};
+  (window.PQ_LISTINGS || []).forEach(function (x) {
+    if (x && x.id && x.name && x.img && x.opts && x.opts.length && !P.some(function (p) { return p.id === x.id; })) {
+      x.fits = x.fits || []; P.push(x);
+    }
+  });
+  var optState = function (sku) { return STOCK[sku] === 'out' ? 'out' : 'in'; };
+  var state = function (p) {   // out = every option sold out (Coming soon)
+    return p.opts.every(function (o) { return optState(o[0]) === 'out'; }) ? 'out' : 'in';
+  };
+  var firstOpen = function (p) {
+    for (var i = 0; i < p.opts.length; i++) if (optState(p.opts[i][0]) !== 'out') return i;
+    return 0;
+  };
+  var soonLast = function (a, b) { return (state(a) === 'out') - (state(b) === 'out'); };  // sold out go to the end
   var BY = {}; P.forEach(function (p) { BY[p.id] = p; });
   var money = function (n) { return '$' + n.toLocaleString('en-US'); };
   var priceLabel = function (p) { return (p.from ? 'From ' : '') + money(p.price); };
@@ -67,9 +85,11 @@
   var grouped = grid.hasAttribute('data-grouped');
 
   function card(p) {
-    return '<button type="button" class="card' + (p.price <= 39 ? ' small-gift' : '') + '"' + (p.anchor ? ' id="' + p.anchor + '"' : '') + ' data-id="' + p.id + '" data-fits="' + p.fits.join('|') + '" aria-haspopup="dialog">' +
+    var st = state(p);
+    return '<button type="button" class="card' + (p.price <= 39 && st !== 'out' ? ' small-gift' : '') + (st === 'out' ? ' soon' : '') + '"' + (p.anchor ? ' id="' + p.anchor + '"' : '') + ' data-id="' + p.id + '" data-fits="' + p.fits.join('|') + '" aria-haspopup="dialog">' +
       '<span class="card-ph"><img src="' + p.img + V + '" alt="" loading="lazy"></span>' +
-      '<span class="card-tx"><span class="card-tag' + (p.cond === 'New' ? ' new' : '') + '">' + (p.tag || p.cond) + '</span>' +
+      '<span class="card-tx">' + (st === 'out' ? '<span class="card-tag soon">Coming soon</span>'
+        : '<span class="card-tag' + (p.cond === 'New' ? ' new' : '') + '">' + (p.tag || p.cond) + '</span>') +
       '<span class="card-name">' + esc(p.name) + '</span>' +
       (p.sub && p.cat === 'Drones' && p.id !== 'a1' ? '<span class="card-sub">' + esc(p.sub) + '</span>' : '') +
       '<span class="card-price">' + priceLabel(p) + (p.was ? ' <s>' + money(p.was) + '</s>' : '') + '</span></span>' +
@@ -82,16 +102,16 @@
     P.forEach(function (p) { if (cats.indexOf(p.cat) < 0) cats.push(p.cat); });
     grid.innerHTML = cats.map(function (c) {
       return '<div class="aisle" data-cat="' + c + '"><h2 class="aisle-t">' + c + '</h2><div class="cards">' +
-        P.filter(function (p) { return p.cat === c; }).map(card).join('') + '</div></div>';
+        P.filter(function (p) { return p.cat === c; }).sort(soonLast).map(card).join('') + '</div></div>';
     }).join('');
   } else {
     var dgrid = document.getElementById('drone-grid');
     var isDrone = function (p) { return p.cat === 'Drones'; };
-    if (dgrid) dgrid.innerHTML = P.filter(function (p) { return isDrone(p) && p.id !== 'a1'; }).map(card).join('');
+    if (dgrid) dgrid.innerHTML = P.filter(function (p) { return isDrone(p) && p.id !== 'a1'; }).sort(soonLast).map(card).join('');
     grid.innerHTML = P.filter(function (p) {
       if (dgrid && isDrone(p)) return false;
       return !grid.hasAttribute('data-skip-a1') || p.id !== 'a1';
-    }).map(card).join('');
+    }).sort(soonLast).map(card).join('');
   }
 
   // Detail content
@@ -99,9 +119,11 @@
     var gal = p.gallery ? '<div class="d-thumbs">' + p.gallery.map(function (g, i) {
       return '<button type="button" class="d-th' + (i ? '' : ' on') + '" data-src="' + IMG + g + V + '"><img src="' + IMG + g + V + '" alt=""></button>';
     }).join('') + '</div>' : '';
+    var st = state(p), pick0 = firstOpen(p);
     var opts = p.opts.length > 1 ? '<div class="d-lbl">Choose</div><div class="d-opts">' + p.opts.map(function (o, i) {
-      return '<button type="button" class="d-opt' + (i ? '' : ' on') + '" data-v="' + o[0] + '" data-p="' + o[2] + '">' + esc(o[1]) +
-        (p.from ? ' <b>' + money(o[2]) + '</b>' : '') + '</button>';
+      var os = optState(o[0]);
+      return '<button type="button" class="d-opt' + (i === pick0 && os !== 'out' ? ' on' : '') + (os === 'out' ? ' soon' : '') + '" data-v="' + o[0] + '" data-p="' + o[2] + '"' + (os === 'out' ? ' disabled' : '') + '>' + esc(o[1]) +
+        (p.from ? ' <b>' + money(o[2]) + '</b>' : '') + (os === 'out' ? '<small>Coming soon</small>' : '') + '</button>';
     }).join('') + '</div>' : '';
     var fits = p.fits.length ? '<div class="d-lbl">Fits</div><div class="d-fits">' + p.fits.map(function (f) { return '<span>' + f + '</span>'; }).join('') + '</div>' : '';
     var stats = p.stats ? '<div class="d-stats">' + p.stats.map(function (s) { return '<div><b>' + s[0] + '</b><span>' + s[1] + '</span></div>'; }).join('') + '</div>' : '';
@@ -113,12 +135,14 @@
     return '<div class="d-wrap" data-id="' + p.id + '">' +
       '<button type="button" class="d-x" aria-label="Close">&times;</button>' +
       '<div class="d-media"><div class="d-big"><img src="' + p.img + V + '" alt="' + esc(p.name) + '"></div>' + gal + '</div>' +
-      '<div class="d-info"><span class="card-tag' + (p.cond === 'New' ? ' new' : '') + '">' + p.cond + ' · In stock</span>' +
+      '<div class="d-info"><span class="card-tag' + (st === 'out' ? ' soon' : p.cond === 'New' ? ' new' : '') + '">' + p.cond + ' · ' + (st === 'out' ? 'Coming soon' : 'In stock') + '</span>' +
       '<h3 class="d-name">' + esc(p.name) + '</h3>' + (p.sub ? '<p class="d-sub">' + esc(p.sub) + '</p>' : '') +
-      '<div class="d-price"><b>' + money(p.opts[0][2]) + '</b>' + (p.was ? ' <s>' + money(p.was) + '</s> <em>Save ' + money(p.was - p.price) + '</em>' : '') + '</div>' +
+      '<div class="d-price"><b>' + money(p.opts[pick0][2]) + '</b>' + (p.was ? ' <s>' + money(p.was) + '</s> <em>Save ' + money(p.was - p.price) + '</em>' : '') + '</div>' +
       '<p class="d-blurb">' + esc(p.blurb) + '</p>' + stats + inbox + opts + fits +
-      '<button type="button" class="btn d-go">Reserve it</button>' +
-      '<p class="d-fine">Nothing to pay now. Pick up at the shop.</p>' + notes + '</div>' + box + '</div>';
+      (st === 'out' ? '<button type="button" class="btn d-go" disabled>Coming soon</button>' +
+        '<p class="d-fine">Sold out for now. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll tell you when it\'s back.</p>'
+        : '<button type="button" class="btn d-go">Reserve it</button>' +
+        '<p class="d-fine">Nothing to pay now. Pick up at the shop.</p>') + notes + '</div>' + box + '</div>';
   }
 
   // Containers per mode
@@ -174,10 +198,11 @@
   }
 
   function wire(p) {
-    var chosen = p.opts[0][0];
+    var chosen = p.opts[firstOpen(p)][0];
     host.querySelector('.d-x').addEventListener('click', close);
     Array.prototype.forEach.call(host.querySelectorAll('.d-opt'), function (b) {
       b.addEventListener('click', function () {
+        if (b.disabled) return;
         host.querySelectorAll('.d-opt').forEach(function (o) { o.classList.remove('on'); });
         b.classList.add('on'); chosen = b.getAttribute('data-v');
         host.querySelector('.d-price b').textContent = money(+b.getAttribute('data-p'));
@@ -190,6 +215,7 @@
       });
     });
     host.querySelector('.d-go').addEventListener('click', function () {
+      if (this.disabled) return;
       pick(chosen); close();
       var f = document.getElementById('order'); if (f) f.scrollIntoView({ behavior: 'smooth' });
     });
@@ -240,7 +266,39 @@
     if (hid) hid.value = tot.textContent;
   }
   function pick(v) { if (sel) { sel.value = v; total(); sel.closest('form').classList.add('picked'); } }
-  if (sel) { sel.addEventListener('change', total); if (qty) qty.addEventListener('change', total); total(); }
+  if (sel) {
+    // WARD's listings join the dropdown; sold-out items can't be picked
+    var mine = P.filter(function (p) { return p.ward; });
+    if (mine.length) {
+      var g = document.createElement('optgroup'); g.label = 'Just in';
+      mine.forEach(function (p) {
+        p.opts.forEach(function (o) {
+          if (sel.querySelector('option[value="' + o[0] + '"]')) return;
+          var op = document.createElement('option'); op.value = o[0]; op.setAttribute('data-price', o[2]);
+          op.textContent = (o[1] && o[1] !== p.name ? p.name + ', ' + o[1] : p.name) + ' · ' + money(o[2]);
+          g.appendChild(op);
+        });
+      });
+      var other = sel.querySelector('option[value="other"]');
+      sel.insertBefore(g, other && other.parentNode === sel ? other : null);
+    }
+    Array.prototype.forEach.call(sel.options, function (op) {
+      var s = STOCK[op.value];
+      if (s === 'out') { op.disabled = true; op.textContent += ' · Coming soon'; }
+    });
+    if (sel.options[sel.selectedIndex] && sel.options[sel.selectedIndex].disabled) {
+      var open = Array.prototype.filter.call(sel.options, function (op) { return !op.disabled; })[0];
+      if (open) sel.value = open.value;
+    }
+    sel.addEventListener('change', total); if (qty) qty.addEventListener('change', total); total();
+  }
+
+  // The A1 banner at the top is written in the page, so it follows the stock here
+  var feat = document.getElementById('bundle');
+  if (feat && BY.a1) {
+    var a1 = state(BY.a1), tag = feat.querySelector('.card-tag');
+    if (a1 === 'out') { feat.classList.add('soon'); if (tag) tag.textContent = 'Coming soon'; }
+  }
 
   var form = document.getElementById('shop-form');
   if (form) form.addEventListener('submit', function (e) {

@@ -8,8 +8,9 @@ site root, where Merchant Center can fetch them once a day:
   merchant-feed.tsv          products (Merchant Center: primary data source)
   merchant-local-inventory.tsv  what is on the shelf at the shop (local inventory)
 
-To change a price or mark something sold out, edit the page markup
-(price / availability), then run:  python3 tools/make_merchant_feed.py
+Stock comes from WARD (the shop assistant): tools/shop_sync.py copies his
+sold-out items and new listings into the page markup first. To change a price,
+edit the page markup, then run:  python3 tools/shop_sync.py && python3 tools/make_merchant_feed.py
 """
 import csv, json, re, sys
 from pathlib import Path
@@ -145,7 +146,7 @@ def main():
                 "gtin": p.get("gtin") or p.get("gtin12") or p.get("gtin13") or "",
                 "mpn": p.get("mpn") or "",
                 "identifier_exists": "yes" if (p.get("gtin") or p.get("gtin12") or p.get("gtin13") or p.get("mpn")) else "no",
-                "product_type": PRODUCT_TYPE.get(anchor, "Drone parts"),
+                "product_type": PRODUCT_TYPE.get(anchor, p.get("category") or "Drone parts"),
                 "custom_label_0": "drone hospital parts",
             })
             local.append({"store_code": STORE_CODE, "id": iid, "availability": avail,
