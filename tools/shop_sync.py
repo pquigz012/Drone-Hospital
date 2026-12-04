@@ -3,7 +3,8 @@
 
 WARD (the shop assistant, pq-assistant) writes two small files when the owner tells him about a sale or a bulk order:
 
-  assets/js/shop-stock.js     which items are sold out ("out" = Coming soon)
+  assets/js/shop-stock.js     which items are sold out ("out" = Coming soon) or removed ("hide"),
+                              and prices changed through WARD (PQ_PRICES)
   assets/js/shop-listings.js  items WARD listed from bulk orders
 
 The page itself reads those files in the browser. This script makes the Product markup (JSON-LD) on
@@ -11,7 +12,8 @@ drone-shop-atlanta.html say the same thing, so Google and the Merchant Center fe
 which reads that markup) never offer something that's sold out:
 
   - every Offer of the hand-written products gets availability OutOfStock when all the items it covers are sold
-    out, InStock otherwise (only that one line of each Offer is touched);
+    out or removed, InStock otherwise, and WARD's price when he changed the price of every item it covers (only
+    those lines of each Offer are touched; the Merchant feed leaves out removed items, see hidden_offers());
   - WARD's listings get their own markup block between the "WARD listings markup" comments, rewritten each time.
 
 Run by the GitHub Action every 10 minutes, before the feed. Safe to run any time: it changes nothing when the
@@ -60,11 +62,12 @@ def read_js(path: Path, name: str):
         text = path.read_text(encoding="utf-8")
     except OSError:
         return None
-    m = re.search(r"window\." + name + r"\s*=\s*(.*?);\s*$", text, re.S)
+    m = re.search(r"(?:^|\n)window\." + name + r"\s*=\s*", text)
     if not m:
         return None
+    end = text.find("\nwindow.", m.end())
     try:
-        return json.loads(m.group(1))
+        return json.loads(text[m.end():end if end > 0 else len(text)].strip().rstrip(";"))
     except ValueError:
         return None
 
@@ -117,7 +120,13 @@ def listings_markup(listings: list, stock: dict) -> str:
             + "\n</script>\n")
 
 
-def sync(html: str, stock: dict, listings: list) -> tuple[str, list]:
+def hidden_offers(stock: dict) -> set:
+    """(anchor, offer name) of the hand-written Offers whose items WARD removed from the shop."""
+    return {key for key, skus in OFFERS.items() if all(stock.get(k) == "hide" for k in skus)}
+
+
+def sync(html: str, stock: dict, listings: list, prices: dict | None = None) -> tuple[str, list]:
+    prices = prices or {}
     notes, out, pos = [], [], 0
     ward = (html.index(START), html.index(END)) if START in html and END in html else (-1, -1)
     for s, e, anchor, name in offer_spans(html):
@@ -127,11 +136,17 @@ def sync(html: str, stock: dict, listings: list) -> tuple[str, list]:
         if skus is None:
             notes.append(f"note: no stock mapping for {anchor} / {name}; left as it is")
             continue
-        want = "OutOfStock" if all(stock.get(k) == "out" for k in skus) else "InStock"
+        want = "OutOfStock" if all(stock.get(k) in ("out", "hide") for k in skus) else "InStock"
         part = html[s:e]
         new = re.sub(r'("availability":\s*")https://schema\.org/\w+(")', r"\g<1>" + SCHEMA + want + r"\g<2>", part, count=1)
         if new != part:
             notes.append(f"{anchor} {name or ''}: {want}".replace("  ", " "))
+        if skus and all(k in prices for k in skus):
+            price = f"{min(float(prices[k]) for k in skus):.2f}"
+            newer = re.sub(r'("price":\s*")[\d.]+(")', r"\g<1>" + price + r"\g<2>", new, count=1)
+            if newer != new:
+                notes.append(f"{anchor} {name or ''}: price {price}".replace("  ", " "))
+                new = newer
         out += [html[pos:s], new]
         pos = e
     out.append(html[pos:])
@@ -147,12 +162,13 @@ def sync(html: str, stock: dict, listings: list) -> tuple[str, list]:
 
 def main():
     stock = read_js(ROOT / "assets/js/shop-stock.js", "PQ_STOCK")
+    prices = read_js(ROOT / "assets/js/shop-stock.js", "PQ_PRICES") or {}
     listings = read_js(ROOT / "assets/js/shop-listings.js", "PQ_LISTINGS")
     if not isinstance(stock, dict) or not isinstance(listings, list):
         sys.exit("shop-stock.js or shop-listings.js is missing or unreadable; the page was not changed.")
     listings = [p for p in listings if isinstance(p, dict) and p.get("name") and p.get("img") and p.get("opts")]
     html = PAGE.read_text(encoding="utf-8")
-    new, notes = sync(html, stock, listings)
+    new, notes = sync(html, stock, listings, prices if isinstance(prices, dict) else {})
     for n in notes:
         print(n)
     if new != html:

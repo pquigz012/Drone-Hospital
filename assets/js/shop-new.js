@@ -58,7 +58,24 @@
   // WARD, the shop assistant (2026-12-04): items he listed from bulk orders (shop-listings.js) and which items are sold
   // out (shop-stock.js). He writes both files when the owner tells him about a sale or an order. The page never says
   // how many are left (owner: "do not show last one").
-  var STOCK = window.PQ_STOCK || {};
+  var STOCK = window.PQ_STOCK || {}, PRICES = window.PQ_PRICES || {}, EDITS = window.PQ_EDITS || {};
+  // Prices changed through WARD, and items he removed ("hide") from the shop: options go, a product with none left goes
+  P = P.filter(function (p) {
+    var ed = EDITS[p.id];   // a new name or main photo set on WARD's control center
+    if (ed && ed.name) p.name = ed.name;
+    if (ed && ed.img && /^assets\/images\/shop\/ward\/[a-z0-9-]+\.jpg$/.test(ed.img)) {
+      p.img = ed.img;
+      if (p.gallery) p.gallery = [ed.img.replace('assets/images/shop/', '')].concat(p.gallery.slice(1));
+    }
+    p.opts = p.opts.filter(function (o) { return STOCK[o[0]] !== 'hide'; }).map(function (o) {
+      return PRICES[o[0]] != null ? [o[0], o[1], Number(PRICES[o[0]])] : o;
+    });
+    if (!p.opts.length) return false;
+    var low = Math.min.apply(null, p.opts.map(function (o) { return o[2]; }));
+    p.price = low;
+    if (p.was && p.was <= p.price) delete p.was;
+    return true;
+  });
   (window.PQ_LISTINGS || []).forEach(function (x) {
     if (x && x.id && x.name && x.img && x.opts && x.opts.length && !P.some(function (p) { return p.id === x.id; })) {
       x.fits = x.fits || []; P.push(x);
@@ -282,10 +299,17 @@
       var other = sel.querySelector('option[value="other"]');
       sel.insertBefore(g, other && other.parentNode === sel ? other : null);
     }
-    Array.prototype.forEach.call(sel.options, function (op) {
+    Array.prototype.slice.call(sel.options).forEach(function (op) {
       var s = STOCK[op.value];
+      if (s === 'hide') { op.remove(); return; }
+      if (PRICES[op.value] != null) {
+        op.setAttribute('data-price', PRICES[op.value]);
+        var np = money(Number(PRICES[op.value]));
+        op.textContent = op.textContent.replace(/\$[\d,]+(\.\d\d)?\s*$/, function () { return np; });
+      }
       if (s === 'out') { op.disabled = true; op.textContent += ' · Coming soon'; }
     });
+    Array.prototype.slice.call(sel.querySelectorAll('optgroup')).forEach(function (g) { if (!g.children.length) g.remove(); });
     if (sel.options[sel.selectedIndex] && sel.options[sel.selectedIndex].disabled) {
       var open = Array.prototype.filter.call(sel.options, function (op) { return !op.disabled; })[0];
       if (open) sel.value = open.value;
@@ -295,9 +319,16 @@
 
   // The A1 banner at the top is written in the page, so it follows the stock here
   var feat = document.getElementById('bundle');
+  if (feat && !BY.a1 && STOCK.a1 === 'hide') feat.hidden = true;  // WARD removed the A1 from the shop
   if (feat && BY.a1) {
     var a1 = state(BY.a1), tag = feat.querySelector('.card-tag');
     if (a1 === 'out') { feat.classList.add('soon'); if (tag) tag.textContent = 'Coming soon'; }
+    var fp = feat.querySelector('.fp');
+    if (fp && PRICES.a1 != null && fp.firstChild) {
+      var was = fp.querySelector('s');
+      fp.firstChild.textContent = money(Number(PRICES.a1)) + ' ';
+      if (was && Number(was.textContent.replace(/[^\d.]/g, '')) <= Number(PRICES.a1)) was.remove();
+    }
   }
 
   var form = document.getElementById('shop-form');

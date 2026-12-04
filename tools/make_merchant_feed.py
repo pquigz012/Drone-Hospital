@@ -112,9 +112,23 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+
+def removed():
+    """Offers WARD took off the shop (tools/shop_sync.py): left out of the feed."""
+    try:
+        import shop_sync
+        stock = shop_sync.read_js(shop_sync.ROOT / "assets/js/shop-stock.js", "PQ_STOCK")
+        return shop_sync.hidden_offers(stock) if isinstance(stock, dict) else set()
+    except Exception:  # noqa: BLE001 - never let the stock files stop the feed
+        return set()
+
+
 def main():
     html = PAGE.read_text(encoding="utf-8")
     feed, local = [], []
+    gone = removed()
     for p in products(html):
         url = p.get("url") or PAGE_URL
         anchor = url.split("#", 1)[1] if "#" in url else "a1"
@@ -124,6 +138,8 @@ def main():
         offers = p["offers"] if isinstance(p["offers"], list) else [p["offers"]]
         brand = (p.get("brand") or {}).get("name", "")
         for o in offers:
+            if (anchor, None if anchor == "a1" else o.get("name")) in gone:
+                continue
             key = (anchor, o.get("name")) if (anchor, o.get("name")) in ITEMS else (anchor, None)
             if key in ITEMS:
                 iid, title, desc = ITEMS[key]
