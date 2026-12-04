@@ -1,3 +1,8 @@
-/* Shop stock, written by WARD when something sells or comes in.
-   Only which items are sold out ("out": Coming soon). Nothing else. */
-window.PQ_STOCK = {};
+/* Shop stock, written by WARD when something sells, comes in, changes price or is removed.
+   PQ_STOCK: items sold out ("out": Coming soon) or removed ("hide"). PQ_PRICES: prices changed through
+   WARD for products built into the page. PQ_EDITS: new names / photos for them. No counts, costs or customers. */
+window.PQ_STOCK = {
+ "mini3": "out"
+};
+window.PQ_PRICES = {};
+window.PQ_EDITS = {};
