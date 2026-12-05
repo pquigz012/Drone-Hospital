@@ -12,6 +12,7 @@ window.PQ_PRICES = {
  "mini3pro-arm-front-left": 69.99,
  "mini3pro-arm-front-right": 69.99,
  "mini3pro-arm-rear-left": 59.99,
+ "mini3pro-arm-rear-right": 59.99,
  "mini4pro-arm-front-left": 84.99,
  "mini4pro-arm-front-right": 84.99,
  "mini4pro-arm-rear-left": 74.99,
