@@ -45,7 +45,7 @@
       opts: [['mini3pro-arm-front-left', 'Front left', 69], ['mini3pro-arm-front-right', 'Front right', 69], ['mini3pro-arm-rear-left', 'Rear left', 49], ['mini3pro-arm-rear-right', 'Rear right', 49]] },
     { id: 'batt', anchor: 'item-mini4pro-batteries', cat: 'Power & cases', name: 'DJI Mini 4 Pro Batteries', price: 119, from: true, cond: 'Used', img: IMG + 'used/mini4pro-batteries.jpg',
       fits: ['Mini 4 Pro', 'Mini 3 Pro'], blurb: 'Single battery, or the full set with the charging hub.',
-      opts: [['mini4pro-battery', '1 battery', 119], ['mini4pro-batteries', '2 batteries + hub', 299]] },
+      opts: [['mini4pro-battery', '1 battery', 119], ['mini4pro-batteries', '3 batteries + hub', 299]] },
     { id: 'case', anchor: 'item-mini4pro-case', cat: 'Power & cases', name: 'DJI Mini 4 Pro Hard Case', price: 100, cond: 'Used', img: IMG + 'used/mini4pro-case.jpg',
       fits: ['Mini 4 Pro'], blurb: 'HPRC 2300. Holds the drone, controller, batteries and hub.', opts: [['mini4pro-case', 'HPRC 2300', 100]] },
     { id: 'springs', anchor: 'item-axis-springs', cat: 'Small parts', name: 'Arm Axis Springs', price: 20, from: true, cond: 'Used', img: IMG + 'used/axis-springs.jpg',
@@ -78,6 +78,7 @@
   });
   (window.PQ_LISTINGS || []).forEach(function (x) {
     if (x && x.id && x.name && x.img && x.opts && x.opts.length && !P.some(function (p) { return p.id === x.id; })) {
+      if (x.opts[0][2] == null) return;   // WARD keeps a new listing off the page until it has a price
       x.fits = x.fits || []; P.push(x);
     }
   });
