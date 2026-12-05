@@ -5,7 +5,7 @@ window.PQ_LISTINGS = [
   "anchor": "item-dji-rc",
   "cat": "Controllers",
   "name": "DJI RC Controller (RC 1)",
-  "price": 350,
+  "price": 299,
   "cond": "Used",
   "img": "assets/images/shop/ward/dji-rc-1.jpg",
   "fits": [
@@ -22,7 +22,7 @@ window.PQ_LISTINGS = [
    [
     "dji-rc",
     "DJI RC Controller (RC 1)",
-    350
+    299
    ]
   ],
   "ward": true
