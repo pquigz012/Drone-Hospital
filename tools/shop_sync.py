@@ -51,6 +51,11 @@ OFFERS = {
     ("item-mini4pro-batteries", "Single battery"): ["mini4pro-battery"],
     ("item-gimbal-dampers", "Pair"): ["gimbal-dampers"],
 }
+# The shop's product ids (window.PQ_EDITS keys) -> their anchor in the markup, for the condition switch.
+PRODUCT_ANCHORS = {"a1": "a1", "mini3": "item-mini3", "neo": "item-neo", "rc2": "item-rc2", "rc-n": "item-rc-n",
+                   "m4arms": "item-mini4pro-arms", "m5arms": "item-mini5pro-arms", "m3arms": "item-mini3-arms",
+                   "batt": "item-mini4pro-batteries", "case": "item-mini4pro-case", "springs": "item-axis-springs",
+                   "dampers": "item-gimbal-dampers"}
 START = "<!-- WARD listings markup: written by tools/shop_sync.py from assets/js/shop-listings.js -->"
 END = "<!-- /WARD listings markup -->"
 BRANDS = ("DJI", "Antigravity", "HPRC", "Insta360", "Autel", "Potensic", "Holy Stone")
@@ -102,7 +107,7 @@ def listings_markup(listings: list, stock: dict) -> str:
         desc += " In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010."
         offer = {"@type": "Offer", "price": f"{float(price):.2f}", "priceCurrency": "USD",
                  "availability": SCHEMA + ("OutOfStock" if stock.get(sku) == "out" else "InStock"),
-                 "itemCondition": SCHEMA + ("UsedCondition" if p.get("cond") == "Used" else "NewCondition"),
+                 "itemCondition": SCHEMA + ("NewCondition" if (p.get("cond") or "New") == "New" else "UsedCondition"),
                  "url": PAGE_URL + "#" + p["anchor"],
                  "seller": {"@id": PAGE_URL + "#shop"}, "availableAtOrFrom": {"@id": PAGE_URL + "#shop"}}
         if opt and opt != p["name"]:
@@ -125,8 +130,18 @@ def hidden_offers(stock: dict) -> set:
     return {key for key, skus in OFFERS.items() if all(stock.get(k) == "hide" for k in skus)}
 
 
-def sync(html: str, stock: dict, listings: list, prices: dict | None = None) -> tuple[str, list]:
+def conditions(edits: dict) -> dict:
+    """anchor -> "NewCondition" / "UsedCondition" for the products whose condition was switched on WARD."""
+    out = {}
+    for pid, e in (edits or {}).items():
+        if isinstance(e, dict) and pid in PRODUCT_ANCHORS and e.get("cond") in ("New", "Like new", "Used"):
+            out[PRODUCT_ANCHORS[pid]] = "NewCondition" if e["cond"] == "New" else "UsedCondition"
+    return out
+
+
+def sync(html: str, stock: dict, listings: list, prices: dict | None = None, edits: dict | None = None) -> tuple[str, list]:
     prices = prices or {}
+    conds = conditions(edits)
     notes, out, pos = [], [], 0
     ward = (html.index(START), html.index(END)) if START in html and END in html else (-1, -1)
     for s, e, anchor, name in offer_spans(html):
@@ -147,6 +162,11 @@ def sync(html: str, stock: dict, listings: list, prices: dict | None = None) -> 
             if newer != new:
                 notes.append(f"{anchor} {name or ''}: price {price}".replace("  ", " "))
                 new = newer
+        if anchor in conds:
+            newer = re.sub(r'("itemCondition":\s*")https://schema\.org/\w+(")', r"\g<1>" + SCHEMA + conds[anchor] + r"\g<2>", new, count=1)
+            if newer != new:
+                notes.append(f"{anchor} {name or ''}: {conds[anchor]}".replace("  ", " "))
+                new = newer
         out += [html[pos:s], new]
         pos = e
     out.append(html[pos:])
@@ -163,12 +183,14 @@ def sync(html: str, stock: dict, listings: list, prices: dict | None = None) -> 
 def main():
     stock = read_js(ROOT / "assets/js/shop-stock.js", "PQ_STOCK")
     prices = read_js(ROOT / "assets/js/shop-stock.js", "PQ_PRICES") or {}
+    edits = read_js(ROOT / "assets/js/shop-stock.js", "PQ_EDITS") or {}
     listings = read_js(ROOT / "assets/js/shop-listings.js", "PQ_LISTINGS")
     if not isinstance(stock, dict) or not isinstance(listings, list):
         sys.exit("shop-stock.js or shop-listings.js is missing or unreadable; the page was not changed.")
     listings = [p for p in listings if isinstance(p, dict) and p.get("name") and p.get("img") and p.get("opts")]
     html = PAGE.read_text(encoding="utf-8")
-    new, notes = sync(html, stock, listings, prices if isinstance(prices, dict) else {})
+    new, notes = sync(html, stock, listings, prices if isinstance(prices, dict) else {},
+                      edits if isinstance(edits, dict) else {})
     for n in notes:
         print(n)
     if new != html:

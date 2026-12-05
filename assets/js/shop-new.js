@@ -63,6 +63,9 @@
   P = P.filter(function (p) {
     var ed = EDITS[p.id];   // a new name or main photo set on WARD's control center
     if (ed && ed.name) p.name = ed.name;
+    if (ed && /^(New|Like new|Used)$/.test(ed.cond || '') && ed.cond !== p.cond) { p.cond = ed.cond; delete p.tag; }   // condition switch on the control center
+    if (ed && typeof ed.blurb === 'string') p.blurb = ed.blurb;
+    if (ed && Array.isArray(ed.fits)) p.fits = ed.fits.filter(function (f) { return typeof f === 'string'; });
     if (ed && ed.img && /^assets\/images\/shop\/ward\/[a-z0-9-]+\.jpg$/.test(ed.img)) {
       p.img = ed.img;
       if (p.gallery) p.gallery = [ed.img.replace('assets/images/shop/', '')].concat(p.gallery.slice(1));
@@ -73,6 +76,7 @@
     if (!p.opts.length) return false;
     var low = Math.min.apply(null, p.opts.map(function (o) { return o[2]; }));
     p.price = low;
+    if (p.opts.some(function (o) { return o[2] !== low; })) p.from = true;   // options at different prices: "From $…"
     if (p.was && p.was <= p.price) delete p.was;
     return true;
   });
@@ -92,7 +96,7 @@
   };
   var soonLast = function (a, b) { return (state(a) === 'out') - (state(b) === 'out'); };  // sold out go to the end
   var BY = {}; P.forEach(function (p) { BY[p.id] = p; });
-  var money = function (n) { return '$' + n.toLocaleString('en-US'); };
+  var money = function (n) { return '$' + n.toLocaleString('en-US', n % 1 ? {minimumFractionDigits: 2, maximumFractionDigits: 2} : {}); };
   var priceLabel = function (p) { return (p.from ? 'From ' : '') + money(p.price); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
 
@@ -104,7 +108,7 @@
 
   function card(p) {
     var st = state(p);
-    return '<button type="button" class="card' + (p.price <= 39 && st !== 'out' ? ' small-gift' : '') + (st === 'out' ? ' soon' : '') + '"' + (p.anchor ? ' id="' + p.anchor + '"' : '') + ' data-id="' + p.id + '" data-fits="' + p.fits.join('|') + '" aria-haspopup="dialog">' +
+    return '<button type="button" class="card' + (p.price <= 39 && st !== 'out' ? ' small-gift' : '') + (st === 'out' ? ' soon' : '') + '"' + (p.anchor ? ' id="' + p.anchor + '"' : '') + ' data-id="' + p.id + '" data-fits="' + esc(p.fits.join('|')) + '" aria-haspopup="dialog">' +
       '<span class="card-ph"><img src="' + p.img + V + '" alt="" loading="lazy"></span>' +
       '<span class="card-tx">' + (st === 'out' ? '<span class="card-tag soon">Coming soon</span>'
         : '<span class="card-tag' + (p.cond === 'New' ? ' new' : '') + '">' + (p.tag || p.cond) + '</span>') +
@@ -143,7 +147,7 @@
       return '<button type="button" class="d-opt' + (i === pick0 && os !== 'out' ? ' on' : '') + (os === 'out' ? ' soon' : '') + '" data-v="' + o[0] + '" data-p="' + o[2] + '"' + (os === 'out' ? ' disabled' : '') + '>' + esc(o[1]) +
         (p.from ? ' <b>' + money(o[2]) + '</b>' : '') + (os === 'out' ? '<small>Coming soon</small>' : '') + '</button>';
     }).join('') + '</div>' : '';
-    var fits = p.fits.length ? '<div class="d-lbl">Fits</div><div class="d-fits">' + p.fits.map(function (f) { return '<span>' + f + '</span>'; }).join('') + '</div>' : '';
+    var fits = p.fits.length ? '<div class="d-lbl">Fits</div><div class="d-fits">' + p.fits.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' : '';
     var stats = p.stats ? '<div class="d-stats">' + p.stats.map(function (s) { return '<div><b>' + s[0] + '</b><span>' + s[1] + '</span></div>'; }).join('') + '</div>' : '';
     var box = p.box ? '<div class="d-lbl">In the box</div><div class="d-box">' + p.box.map(function (b) {
       return '<figure><img src="' + IMG + 'box/' + b[0] + '.jpg' + V + '" alt="" loading="lazy"><figcaption>' + b[1] + '</figcaption></figure>';
