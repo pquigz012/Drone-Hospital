@@ -6,5 +6,8 @@ window.PQ_STOCK = {
  "rc-n2": "out",
  "rc-n3": "out"
 };
-window.PQ_PRICES = {};
+window.PQ_PRICES = {
+ "axis-springs": 19,
+ "axis-springs-kit": 29
+};
 window.PQ_EDITS = {};
