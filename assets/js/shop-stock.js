@@ -8,6 +8,8 @@ window.PQ_STOCK = {
 };
 window.PQ_PRICES = {
  "axis-springs": 19,
- "axis-springs-kit": 29
+ "axis-springs-kit": 29,
+ "mini4pro-arm-front-left": 84.99,
+ "mini4pro-arm-front-right": 84.99
 };
 window.PQ_EDITS = {};
