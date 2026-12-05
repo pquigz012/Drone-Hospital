@@ -28,6 +28,28 @@ window.PQ_LISTINGS = [
   "ward": true
  },
  {
+  "id": "l-0002",
+  "anchor": "item-gimbal-camera-front-cover",
+  "cat": "Small parts",
+  "name": "Gimbal Camera Front Cover (E24 F1.7)",
+  "price": 15,
+  "cond": "New",
+  "img": "assets/images/shop/ward/gimbal-camera-front-cover-1.jpg",
+  "fits": [
+   "Mini 3 Pro",
+   "Mini 3"
+  ],
+  "blurb": "The black frame around the camera lens (marked E24 F1.7). Fits the DJI Mini 3 Pro and Mini 3 gimbal camera.",
+  "opts": [
+   [
+    "gimbal-camera-front-cover",
+    "Gimbal Camera Front Cover (E24 F1.7)",
+    15
+   ]
+  ],
+  "ward": true
+ },
+ {
   "id": "l-0003",
   "anchor": "item-mini-4-pro-gimbal-protector",
   "cat": "Small parts",
@@ -65,6 +87,25 @@ window.PQ_LISTINGS = [
     "mini-3-pro-gimbal-cover-white",
     "DJI Mini 3 Pro Gimbal Cover (white)",
     29
+   ]
+  ],
+  "ward": true
+ },
+ {
+  "id": "l-0005",
+  "anchor": "item-gimbal-side-caps",
+  "cat": "Small parts",
+  "name": "Gimbal Side Caps, Left + Right",
+  "price": 15,
+  "cond": "New",
+  "img": "assets/images/shop/ward/gimbal-side-caps-1.jpg",
+  "fits": [],
+  "blurb": "Replacement left and right side caps for the gimbal.",
+  "opts": [
+   [
+    "gimbal-side-caps",
+    "Gimbal Side Caps, Left + Right",
+    15
    ]
   ],
   "ward": true
