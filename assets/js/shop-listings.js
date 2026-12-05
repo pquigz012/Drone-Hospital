@@ -26,5 +26,47 @@ window.PQ_LISTINGS = [
    ]
   ],
   "ward": true
+ },
+ {
+  "id": "l-0003",
+  "anchor": "item-mini-4-pro-gimbal-protector",
+  "cat": "Small parts",
+  "name": "DJI Mini 4 Pro Gimbal Protector (clear)",
+  "price": 29,
+  "cond": "New",
+  "img": "assets/images/shop/ward/mini-4-pro-gimbal-protector-1.jpg",
+  "fits": [
+   "Mini 4 Pro"
+  ],
+  "blurb": "Clear cover that holds the gimbal still and protects the camera in the bag. Take it off before flying.",
+  "opts": [
+   [
+    "mini-4-pro-gimbal-protector",
+    "DJI Mini 4 Pro Gimbal Protector (clear)",
+    29
+   ]
+  ],
+  "ward": true
+ },
+ {
+  "id": "l-0004",
+  "anchor": "item-mini-3-pro-gimbal-cover-white",
+  "cat": "Small parts",
+  "name": "DJI Mini 3 Pro Gimbal Cover (white)",
+  "price": 29,
+  "cond": "New",
+  "img": "assets/images/shop/ward/mini-3-pro-gimbal-cover-white-1.jpg",
+  "fits": [
+   "Mini 3 Pro"
+  ],
+  "blurb": "Snap-on cover for the camera and gimbal while the drone is packed away. Take it off before flying.",
+  "opts": [
+   [
+    "mini-3-pro-gimbal-cover-white",
+    "DJI Mini 3 Pro Gimbal Cover (white)",
+    29
+   ]
+  ],
+  "ward": true
  }
 ];
