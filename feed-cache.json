@@ -1,15 +1,204 @@
 {
- "updated": "2026-12-05T21:32:25.463447Z",
+ "updated": "2026-12-06T02:41:31.965933Z",
  "errors": [],
  "counts": {
   "general": 200,
-  "local": 64,
+  "local": 63,
   "robotics": 24,
   "military": 28,
-  "consumer": 38,
-  "laws": 39
+  "consumer": 40,
+  "laws": 40
  },
  "items": [
+  {
+   "title": "Is Ukraine employing a tactical combination of drones and tanks on the battlefield? - The Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0RrY0JGdFdsSl9LRi13ZXBEQUJMR3E0Q2U2WjR5bE9hWkVPT0sxY2pwbjlsWm56QXZrR2FxT05nT00wcmx1OGtYU3l4bkp0ZlVqVkVkZzZ5aVpLU0doVW1NaTlaTzZnRkItRm8zUHBzTFQ1UV9xblNmRUhvNzllcTdlbkVsZW5MUkhDSHJMZ0dZR3hDSWEtVUg0LTFETnpnY1E4aTI0Y3pBcVEzTTBPQXhTVQ?oc=5",
+   "pubDate": "2026-12-06T02:00:00Z",
+   "description": "",
+   "source": "The Business Standard",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Drone Boat Rescues Pilot of Downed $60M U.S. F-16 Near Strait of Hormuz as Military Probes Friendly Fire - Latin Times",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fWF9hQ1IwbFEzOUxpbm84bkpyYzN0clkzV2dsRjZkMHlvc3lHdGN4NjlMTDYwNm0tSlNKR21KUTJacUpLckdMM1M5V2pjODV1RlNpOUY5dG5HQVZWQl9CbnYtcjFudlJURUFfcFpUQzgtRnJwdUhZ?oc=5",
+   "pubDate": "2026-12-06T01:46:27Z",
+   "description": "",
+   "source": "Latin Times",
+   "feedLabel": "Military (Google News)",
+   "topics": [
+    "military"
+   ],
+   "local": false
+  },
+  {
+   "title": "Is the Mile High Drone Show canceled tonight? Yes, Saturday's show is off; the tree and market stay open - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1J6bm5PZi1BZ21qenBJMlNEWGFCQUxTTlFaUncyS0g4SGRSSTdyb2VtZWE3em94SzlkcGQzajlLNE5pcTRGeDFwdmxPQVA0MS1heC1tTEZjTnZ3aHk3NTNmcmZ2N1Y2VmNId1VpdnFxb1hIT3FxX1RMbkJnd2xNblFlV285dGVGQWZxWU5kYnN5aVBtTlpwRzk5NVVOZjNXZUZyU2tB?oc=5",
+   "pubDate": "2026-12-06T01:29:47Z",
+   "description": "",
+   "source": "Nacionale",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Saudi-led coalition intercepts Houthi drone targeting Riyadh region - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTS14blpTb3I4OFpQOXU4MlhEX2M3dkthMDFqc2xoZ19xSDNPOUlBMV9mdDFqd1FqVWt2eHZWdlNVbWQybVRWYmo5V3ZOQllkVUE4cGszeDBnZVhvUEhIcXhuTFhBbWFySmxsMHZvWmFWeXVwM25ZQ3NsQWcybEY5WWRoNFFWeThsNGhIQ2xKamR0ak8wbm44dW03OEVrOU5vVkhkTm93bWZoYlZBZ1FwYWpn?oc=5",
+   "pubDate": "2026-12-06T01:11:22Z",
+   "description": "",
+   "source": "Anadolu Ajansı",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "U.S. forces struck an Iranian sea drone - KTVN",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDN2X05UcHZLTUxCdW55UmxoWUlSM2p4ajlXLTQ0OE51MHVoVWxWMzBnNUZKUDZDWXRfTFlHNkYzR20xeFpFNGlaMzAzcUFUT2dJYWlaSmNDT2V5bXNROXc1RFZRY0VTaTFUM2g3M1J2a0h5R01Lc0pNR2xLV3g3ejBXRTc2bm8xenVxWlZjcEFGU0htT0Fwb0JWdGlUeTJYcHZneVBUejZwSVpPSldIb0NvNHdRYlJHSVU1R0w3OA?oc=5",
+   "pubDate": "2026-12-06T01:10:00Z",
+   "description": "",
+   "source": "KTVN",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Saudi-led coalition air defences intercept Houthi drone over Riyadh region - Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRGM1YUh5OXQ5NWNudlBrUVBTQU1IZWp4eUFURnA5U1lEaDZZRFZRNkNvVlJzQWZGVGJnUVQ3a2dpSGdlWXFZUW1kZm9fbjNfa0YwUFVfdmVpVjNRS2NITnRpTk82YkhmRHdPN1JRVWhRYmZZWThEZXpCMi1WdnU4bDhRNmNOYzFnVHNteVdVdzdJSzNzMkJkcXlSSTZlYTMzcnBfOTVYZWhrUFpjd0VJUGxodVZ2V1lWeGI5bUcwV0htQQ?oc=5",
+   "pubDate": "2026-12-06T00:57:00Z",
+   "description": "",
+   "source": "Middle East Eye",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "KPD: Drone helps officers find man accused of pointing BB gun at people - WVLT",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2VUVWw3X3VGRFFsWHlKdl9jMS15NnVhdHY5eEcwT3ZHeFZMeFZ3amszMDg0NTFRaXdXVG9pdmxvNXRrSUJ1SEtZSmItQ0NqR1F1VksweUpud0liR25pRmFOS1h0NGc0d2NMSE43azE5TmMzVm1wTnRDYXRqRVA3bVlUaXRsTHVuR1VIN0UzZjNWeXVQMDdQTmVrR1hfWjM4VnlUQg?oc=5",
+   "pubDate": "2026-12-06T00:55:00Z",
+   "description": "",
+   "source": "WVLT",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Ukrainian missiles, drones reportedly target Russian chemical plant in Tver Oblast - The Kyiv Independent",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0Nhajl4dDYtR1BRdXhZTWVDdnlyNXZwb3ctcUZzX2Ftei1Fdnd3ODg3RFhKXzhEdkZrMUdrRjZPQW1Mak1yaUFuTzNsQkVRdHVxV0F2bFdsSU5MZWJaa2lTVWZTSzJoaDdlTllBa29oVjZDMGh1SDhsNmFGR0FwY1gtYVRhanFsdkxCblgxSW5DWVNreVZPLWIzQ0RIZlRM?oc=5",
+   "pubDate": "2026-12-06T00:41:10Z",
+   "description": "",
+   "source": "The Kyiv Independent",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "US lost 69 drones in Iran war: NYT - https://dailyasianage.com/",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Mamk1YlBPNzA5U1NWc3JONUdhZnpBSHNYOVZ0QUlIUWhCT2ZBQm1rQUVZZzlxbnhtaWNxVXNtSFRBTy1IdHRPNFUtVDVUa1pCdG1DRU9idGxXMlg1Z1Z4WTFNMVREazdmblhza1RNa0M2R2U0d0FPTUNGSQ?oc=5",
+   "pubDate": "2026-12-06T00:19:37Z",
+   "description": "",
+   "source": "https://dailyasianage.com/",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Faster, cheaper, home-grown: India’s blueprint for future drone wars - South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3RSWTVYRzFXMVNyY0lNbUloTXBQX2Q5M0E4bFpuQnUyeDhMMXZWOXJ5Tl9scU1YeWtEYWt5WWpIOExuTFRVaU1NR1Jka2x1RWYydDg1RnhXUGk2MlRoNjN1azMzZVZDNjFXd3BnVUVxRU5VRFVGRWJ6TklEOWhEQWxsbzAwdS1neW04U1RqZS1qMWM4NGltMjVBTTAxM0ZVc3psbm5OQUl1dm9Da0pV?oc=5",
+   "pubDate": "2026-12-06T00:00:12Z",
+   "description": "",
+   "source": "South China Morning Post",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "robotics",
+    "military"
+   ],
+   "local": false
+  },
+  {
+   "title": "Russia downs 21 drones flying toward Moscow - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXdKU2FXLXE4QXNJNGIyR3B3a0xzU1I1bGtoOUdxREFwZm1lMWRPSjlBa2tYeXdQTUFKM3F6RDZRbmU1a3BBYTM0dGpMeV9YTndfUkw0bmt2VnhhX2JsSFR3WEFOLW5JS0V6akpQRjRjeTQyMU80WDZ2NC1GaWQtWHBsSFlBajlrX0pjQlZKTHZEQQ?oc=5",
+   "pubDate": "2026-12-05T23:55:00Z",
+   "description": "",
+   "source": "Breakingthenews.net",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Ukraine launches 1,000-plus drones at Russia, sparking St. Petersburg oil fires, 1 dead - WRGB",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN01EekptaFdCaWpoakxsdUhxdDVscjE3a1pVdEh4UGp2Yk5WSVJHMlV4cW5lcWd1Y1hTVXR2YkFyeWFUNnR1b0JnazdUNFRJMXAzYTFQOTR4eE5mMnJQaEZWZnc1UW1lbDlibnVBSDQ1cjRIUTFHYklLa0xzaG03UEdsSkJVSVB0YzlVdmlUV1Jldjg3VWIwLXNwZ3RQUDNmYWdzc1o5b2JEeWFnUENrS3duNlc0Z3dJejFVOHhSTVFackFoNExnMUNvVERJaVBCanVjeG9Hcw?oc=5",
+   "pubDate": "2026-12-05T22:54:28Z",
+   "description": "",
+   "source": "WRGB",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "What happened at the Zaporizhzhia Christmas tree? A Russian drone hit the square, injuring five - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnNXUzQtSzl2OGpZS1E4M0VTVlN2bXZTd2dlN2hnclp1dnZsWVNXQXJJVHBJU1N2NUtGVmwzVjg5OTRMNmVpb29zd3o4bVhfNjRHME5rcTRRazQzNmRuWENNSng3MUx2aFVCUUlMVVl0S3hMVUpYem1FRlVUMFZyRTZtTlhpWU9aYnF6OEgxTnVDSUJUVjBLMkpUTkNkTmtoT2NEMTZUR3hQYjcxc1VCdkdnSFhfM0tJRlJzS21xVjFoNEdETXJN?oc=5",
+   "pubDate": "2026-12-05T22:31:24Z",
+   "description": "",
+   "source": "Nacionale",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Russian drone strikes Ukrainians gathered at Christmas tree — injuring toddler, her baby brother - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGJtall0dWZIYmlBY1JoeURTb0FiSnVFV29JWWlqa0g4RkRNTXR1Nk1tdWlKaUQ4VzNMdmphb1hBU2xQUjR2ejRkci0yY0VrNVJiUTQtRDFTRTRad2xyVUllS3ViZmZseXgzZVlWYzk2MmVOZS12eXlwbkJlMk55NmdicnRvN19iWGlmQ0RkTFR1UTV4dHo4Q3QtYWlGNEJKdWp3a3VHdllweEdueDctV25ETmFlck1yWkx2M2kyeDBkVUc4MWtCdXhsTFU?oc=5",
+   "pubDate": "2026-12-05T22:09:57Z",
+   "description": "",
+   "source": "New York Post",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Rain Coming to Nutley Sunday. Will Tree Illumination, Menorah Lighting, Drone Show, and Living Nativity Be Affected? - TAPinto",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNV9TOG1RY0k3VWRqS3NLUl9FVDAyTE9RQzBkODVIUDYwelVmbWhTMVRGYzQ3M1BFWjVmbUxfUDFqQzVua25lZjZ5dmxMYXJHdUtBaE5CbDEyTlBITWNIamtOYm9KdmRFa3NtS19lVGRuUVRVSDJMdHVCNHlVQXhCMVRfcFFyZzFRdmk1b19PMk9vTTNpSThBUzcxSnk2ZXJySzdLZkhPZ3UyV1NWYXRTVnRyZkdsTFJqSWhha0hTMjdlWjNuNUJaZjh5eDhlSzd5cTFlNFl3S1ZSVFZOR292bnZ5Sl9HSWdHZXdnZFdRb3dSME1ITHprUGFmTnBSOWs4ZGc?oc=5",
+   "pubDate": "2026-12-05T21:56:10Z",
+   "description": "",
+   "source": "TAPinto",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
+   "title": "Hamilton Police set to launch drone-as-first-responder program - Toronto Sun",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXN4U2V4TzFGenVyTDVtX1M0cVM5RTk4cDJGWFU0NXpGUWlYQTZVV0t4U1R4XzR0ZGZ0TEduRzlXcFQ0dm5iQ2dSZk9kMXlLZE12RUJDMU8zYlNkT3hqM2x2aWZQWGxHUUNFbGpkT2hQSjRMU1hOYWlieG10eUp2NnN4NGFkYV9jYmU1dFF6WERKV3FnMElMUGpjMzJDcmNmZmx3?oc=5",
+   "pubDate": "2026-12-05T21:54:27Z",
+   "description": "",
+   "source": "Toronto Sun",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Iran Claims It Trapped US Drone Boat Sent To Rescue F-16 Pilot Near Hormuz - https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTFR4U3ViaEhsMHZKR0dYcjhRemZrcUdiYzNvWVZMWE5hb3dlZUc5Tk9RNnE0ZmlfN29yTk12U1E2X3Z1LUtKeGg3ZFhqajJRZmV4ZkUyMXBFTTBoTThjYkZRQ0xhcHU0Q3RENmF1Y1lxUQ?oc=5",
+   "pubDate": "2026-12-05T21:51:23Z",
+   "description": "",
+   "source": "https://houseofsaud.com/",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Mile High Drone Show canceled due to weather - KDVR",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WY0VDeWZxNkd2Q3NWTzZGT3BlTktlZmpWNFhzcFpWVlA0Y3pZNWxlZ3I2bFdnR0FtaGt2UmRkT1dzTVZyV0JYRGVYdFRvWFE4N1QyMXpnSjBCc2FObjlxeUt4YUE2V1NwV3NCTEhFbkJlSVlWZkhISVRNS2xDd9IBgwFBVV95cUxOMmhwUjk3RmxqLTF0WTJJQXdZUFFseVUzcFowOFI3SDlTQXB4cmFBZEowa3JBWm56N3Fqd2ZDemFpVVE0UzlrelBhTHZtY1RubE5ZTi1vVjIxdVEyemhFNHhTRE9Cb3RFVmIwYU9yX3VRVzBDZXdIS3Fza25saGFtdnpjMA?oc=5",
+   "pubDate": "2026-12-05T21:48:17Z",
+   "description": "",
+   "source": "KDVR",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
   {
    "title": "Mishawaka Winterfest kicks off holidays with parade, tree lighting, and drone show - WSBT",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYTNrTkZDV09BWDE5T2pVeVU1Z2pIZXhMbWhOSzJMc0hhWlRPYzlpclZFdk50WnB4d3N6M0J1WnYtcGk4QV9NRmk3bGQwZjVra2FNRm82Qm02MW8wZXJ1eXpzekpLVmxvRldQX3NuNDZ4N3gwdVlLcGJ4MnJ4dEVpT2pBemRBdk1feGxEN1lvV3RBbTJFa3NubFVrUGtDb1RnNGx3cDZsMEd5ejls?oc=5",
@@ -19,6 +208,28 @@
    "feedLabel": "Consumer use (Google News)",
    "topics": [
     "consumer"
+   ],
+   "local": false
+  },
+  {
+   "title": "Russian drone strike hits children - NonStop Local Billings",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1B4TmJ6bVFQTHlGWGdIS0RBbXJjdW9YZzNpa0paeUZKTDRjVDkwZ3MteGd6c21tR0w2Q0Z0YU9lby1OMlFNeGlfdU8zeHloRHZ6UFV5VVF6MkFuTHQwU3cxeGxGbVI1NjloTmVrUXBxMHdzMkFjbTBhQk5FaWdmOGJ2Z0hCbk5UbGxUVFdfUkRvNEUweUZGa2Yyc3NDcTVVaVRSMnUzYw?oc=5",
+   "pubDate": "2026-12-05T21:26:35Z",
+   "description": "",
+   "source": "NonStop Local Billings",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "NATO plans autonomous counter-drone zone on eastern flank in 2027 - Военное дело",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMndvbVIyYmdJaEdOZUJPcXk3UG1aWmlUZ3BsVTNuU2x3QkktRUkxMmd4Nm1ENjRLT2pDTGhsRUwxRlZEX1dhVE1rOFM1S2U5RWl0T0JYTjM5RS1ZNC1rR3diTV9kZGlfbzF0N2lzMVJ5aGZpeU1ZOUtFbjNCejAzajhESlRjcTVOQ0ZfUDZFanlwYmpNZ0NCZXFzUzFZaFZydzNOWjVrY2pmQQ?oc=5",
+   "pubDate": "2026-12-05T21:22:02Z",
+   "description": "",
+   "source": "Военное дело",
+   "feedLabel": "Military (Google News)",
+   "topics": [
+    "military"
    ],
    "local": false
   },
@@ -33,13 +244,47 @@
    "local": false
   },
   {
-   "title": "Vladimir Putin claims that Ukraine uses drones with components supplied from abroad, assembled by skilled personnel dating back to the Soviet era. - Informat.ro",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3dCQ0pHaG81UlgteUNsTXJsZFpPSXBjNmZ0LXlod0hlS00tT3EtaXZjem5OekFCNm9IaTVBSi1UbnZMb0g4aHhsLXZTa2dfV2Z1b3dpQjhsMzFqSktkQW1XWjUxUHExNUpQR0xwelFUc2lhZFhjZS1fR1dscFRXNW5Fdy1iOHRreElvVmtqYjdZY252RWRJTDFZOE40QzJhM3dNcXZiNm9UUQ?oc=5",
-   "pubDate": "2026-12-05T21:00:51Z",
+   "title": "Cartel Drone Strikes Evolve in Mexico - CrashOut by Ioan Grillo",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBVlFHdGlTVG1OenlGZ0ctOGFHckRjV0hhUWJHR0RVT2UwekxPZmlLWEhWMnhGMnJGdGMxTnNYaFFJRGZxbnVBdmdSb2pKamF6bGIwbzFTdkxkcXNSeVp4ZGF2WGZIZ1pjYVhNMW5qSEZoOFo2UEFCbw?oc=5",
+   "pubDate": "2026-12-05T21:18:45Z",
    "description": "",
-   "source": "Informat.ro",
+   "source": "CrashOut by Ioan Grillo",
    "feedLabel": "Drone headlines today (Google News)",
    "topics": [],
+   "local": false
+  },
+  {
+   "title": "Free holiday festivities and drone show in Huber Heights - WDTN.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTk1WjRsZlRaWGNUU1JwazBwS0JDYjdEYllsb0UwY1VrRXZqR2o5aFBXbGVncW1BWFR1cloxMjEzb25UVHRJNzZQekFqNF9QQ2dKcEcwZlFPX3I1QURQVV9seUdaeXZNamMzZVlOU0RNdERxa1UzQnE1TGtrOTVPT2doYTdIc3lWOHdF0gGQAUFVX3lxTE10dDN2aGx0bk53UHR6b2RXR1JtOEgtZkNQWkpvOUlKa3ZQcHI4S19qZ2puQ29UQUVfSlFhM21UMWdzZzE5SEdPdFBBVHlwdWplUG5wLXJZX3VYZGxxTlpnc2JOaEtBaFBPa0owNkFPSG5NVDlIX2gxRzhjZmp2WEdGbEJNcmVzZThuNzlCRl9NRA?oc=5",
+   "pubDate": "2026-12-05T21:09:59Z",
+   "description": "",
+   "source": "WDTN.com",
+   "feedLabel": "Consumer use (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
+   "title": "One jet-powered drone was shot down and another suppressed overnight in Zakarpattia - Mezha.net",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVZsZ0JuNl9vWDNqbFBRMjc0aHpTbXFEeU9yVHcwM1Q4Mlk4cUNNUG51b05COXhiYTdzZTRYNHh2QUpMWUZDVlpGMWoycDkweHlGZ0dEMURacFh6ZVVkV1J4bVRnM251TG5EUWszSUhiWm5NTVlwYWl5WnVRUXlrUDQwWnNkS0k?oc=5",
+   "pubDate": "2026-12-05T20:46:21Z",
+   "description": "",
+   "source": "Mezha.net",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "France Stands Up First Naval Drone Flotilla for Mine Warfare - The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSWhUTVJ5MW5zLXg1eTJPbEJmNmcwTmN4SnUxUjc3c3NKYk1ja2ZNZkZ0aFNia1NKVlRVcHM5OF9UTFVkWENfRHVWSm42YmQyR0pUWkJUZWRIWDZkbnZhdzF5d3NFM2pMX3BqWk9vWGVyaC1tTmlfQVVPNjFKdzkwRGlYdzBoNlBqSDIzUXJLS0E4azBMdU50eEhDa3FQak9BNEEza0xn0gGmAUFVX3lxTE9JaFRNUnkxbnMteDV5Mk9sQmY2ZzBOY3hKdTFSNzdzc0piTWNrZk1mRnRoU2JrU0pWVFVwczk4X1RMVWRYQ19EdVZKbjZiZDJHSlRaQlRlZEhYNmRudmF3MXl3c0UzakxfcGpaT29YZXJoLW1OaV9BVU82MUp3OTBEaVh3MGg2UGpIMjNRcktLQThrMEx1TnR4SENrcVBqT0E0QTNrTGc?oc=5",
+   "pubDate": "2026-12-05T20:40:41Z",
+   "description": "",
+   "source": "The Defense Post",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "military"
+   ],
    "local": false
   },
   {
@@ -48,16 +293,26 @@
    "pubDate": "2026-12-05T20:39:12Z",
    "description": "",
    "source": "UA.NEWS",
-   "feedLabel": "Military (Google News)",
+   "feedLabel": "Drone headlines today (Google News)",
    "topics": [
     "military"
    ],
    "local": false
   },
   {
-   "title": "Slideshow: Madrid-Waddington team wins drone soccer competition - North Country Now",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ0ljVUJXWlNQcEV4ek9JRGdZTVg2cWpHX0Yxb0NRTlVUQ3VnZVJqUldKdGo2OTU2blhKZWdUaklCLUVxZkpGaHJKd0ZDc1Z5YkZ6cXRiNmJmbEpNMml4bERjdmQ2U0RnOGF6WE5reTJuWmFGSlN0alNIbUtzRUpoOU5LM010QmJhaks5cDltU3N2OU9KY0JFODhMR201dXVPMVp3amxzT2g?oc=5",
-   "pubDate": "2026-12-05T20:32:00Z",
+   "title": "Ukraine strikes Moscow and 9 Russian regions with hundreds of drones - RBC-Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObnRkVkxVUnlaVXN6T2ZDUVhSSVF4NkJqZ0dva3pVbXFKbGpsdkc1ZVhFS2VaM2RCYk5mWWJybEhERnQxSXhKaENvMVNQWmpZcldkd09Ed0xmMUdkdm81NXEzMmNzWFllMl9GRDRzaDltdll4WkFaNnE3Nmo4YllOd1R5MmczOUtLam9nc0lscDhTVnFxOEJr?oc=5",
+   "pubDate": "2026-12-05T20:30:09Z",
+   "description": "",
+   "source": "RBC-Ukraine",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Madrid-Waddington team wins drone soccer competition - North Country Now",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1VrWl9rQ25sZFNQOWNtM2l1QldiR0xVb1hnQkhpeHlrRHZkcmx3UUlteEVkTWotbEZ1aVZxanNTR3ZWcmkweHBtUUVGUVFXZFNNR2FhaVIxZGV0Y1FhbDJRSTYydWJYTHRVZlhNWVR2MEVvd1dCemZxNUdhMmJIYjVQNVVyaW0tODZZRjc0ZnZ4LWVpOFR6MXBUMA?oc=5",
+   "pubDate": "2026-12-05T20:23:04Z",
    "description": "",
    "source": "North Country Now",
    "feedLabel": "Drone headlines today (Google News)",
@@ -65,11 +320,33 @@
    "local": false
   },
   {
-   "title": "KPD: Drone helps officers find man accused of pointing BB gun at people - WVLT",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHVJRU92ZXFKZnhFcmVLWW80bDFjTjM4SktaNnUyVkNRMlFHbHp0Z2QxczNkYVMzS1ZyanFieUhPMEJzUDlqckZXTlVPaTdKZHFRRUJuNWNFU3VSOVhwZDhFVHk0Y0Rhb2lCczBqMWNld2xaZnJWby10SVEzb1Fyb3pEOEM2eml2ZE9iaXQ1MWdLdlZaWWZjaFVORlE?oc=5",
-   "pubDate": "2026-12-05T19:45:00Z",
+   "title": "Moscow and 9 regions under attack: Ukraine strikes Russia with hundreds of drones - frontnews.eu",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPdTIwYllHcHBkV3dPMlRWLWlQUGdYd0otZWtoWDYzVm9rdThSOGxZOGt1YXl2b2FXaG5EdDRfM0tESDlRRlAwdU41WXZXNi1jd2xvNw?oc=5",
+   "pubDate": "2026-12-05T20:08:00Z",
    "description": "",
-   "source": "WVLT",
+   "source": "frontnews.eu",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [
+    "military"
+   ],
+   "local": false
+  },
+  {
+   "title": "Shafaq News..Balloons and drones carry crystal meth across Southern Iraq - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVgyazZrTHh4SlI1LUdvdXJ3UUI0RlNUSm5oZnpQWS1JZFV2aGYwYlJJV0c0UTYxLUptb05SUTRMdlh1dEMwUTdRckJ2RjFETVVFQ0lZOGw2eTMzb2xXX3VGX0xpb0VsWXJOa040UzBFdVM2elZCNG1MR2YxbWlqMElkNUR1akVPYUl2UkJqSld0dlhC?oc=5",
+   "pubDate": "2026-12-05T20:01:34Z",
+   "description": "",
+   "source": "شفق نيوز",
+   "feedLabel": "Drone headlines today (Google News)",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "RSF drone strikes civilian sites in Sudan’s Blue Nile region - Sudan Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pWFdvSnROLWpMa3FaSXZKaENveXlrYlp1NHFBaVZIcmpZcTYtZklEY2JTMGI5bWpDenZHUmNBVXBmNFNoZFZULUl5VEZlX3U4?oc=5",
+   "pubDate": "2026-12-05T19:35:46Z",
+   "description": "",
+   "source": "Sudan Tribune",
    "feedLabel": "Drone headlines today (Google News)",
    "topics": [],
    "local": false
@@ -82,18 +359,9 @@
    "source": "DroneXL",
    "feedLabel": "Drone headlines today (Google News)",
    "topics": [
+    "consumer",
     "laws"
    ],
-   "local": false
-  },
-  {
-   "title": "Opinion - How Drones Can Bridge the Indian Navy’s Helicopter Gap and Turn Warships Into Mini Aircraft Carriers - Defence.in",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOam9iejRmTUNUQ2Y3R01rMHI1MktZYlZlZGdWbVF5RTAwXzBYRTlhRGNpTElscHUwSEtwWkpidllkNG1tWXloRVFsb0Q2eUJOY1NCemhucUloVUJ5NVlOZmUxT1VyRTQ1QkQzZ0hSdUE0S0xFdGdrS0dZd01hOGdZeTVPdWpKbFFxZkNvaERBNllUcU5Oc1RMdElyT1czMjVqNjdhSGIzUks5STVtbjZRWEowa1BqMURTOU1LTVc0R21xWU5oejlyTkVsSGU0OU8wbHlEVnVKSUZ0Uk0?oc=5",
-   "pubDate": "2026-12-05T19:11:27Z",
-   "description": "",
-   "source": "Defence.in",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -114,30 +382,10 @@
    "pubDate": "2026-12-05T19:09:43Z",
    "description": "",
    "source": "KGUN 9",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "Laws & politics (Google News)",
    "topics": [
     "laws"
    ],
-   "local": false
-  },
-  {
-   "title": "Russian drone strikes Ukrainians gathered at Christmas tree — injuring toddler, her baby brother - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGJtall0dWZIYmlBY1JoeURTb0FiSnVFV29JWWlqa0g4RkRNTXR1Nk1tdWlKaUQ4VzNMdmphb1hBU2xQUjR2ejRkci0yY0VrNVJiUTQtRDFTRTRad2xyVUllS3ViZmZseXgzZVlWYzk2MmVOZS12eXlwbkJlMk55NmdicnRvN19iWGlmQ0RkTFR1UTV4dHo4Q3QtYWlGNEJKdWp3a3VHdllweEdueDctV25ETmFlck1yWkx2M2kyeDBkVUc4MWtCdXhsTFU?oc=5",
-   "pubDate": "2026-12-05T19:08:00Z",
-   "description": "",
-   "source": "New York Post",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Unmanned drone boat rescues US F-16 pilot in Strait of Hormuz - Fox News",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yclJSYkpwTUdBNWpnd2tKUkVOV0s3RFBJSUFsWE5ia3NEVnBuWU1IRHh0RjNCOGxEdldHc2UyVmlHRHgwVmZERG9HSHFVdzVqcm5EMzlR?oc=5",
-   "pubDate": "2026-12-05T19:05:58Z",
-   "description": "",
-   "source": "Fox News",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -186,16 +434,6 @@
    "local": false
   },
   {
-   "title": "US lost 69 drones in Iran war: NYT - https://dailyasianage.com/",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Mamk1YlBPNzA5U1NWc3JONUdhZnpBSHNYOVZ0QUlIUWhCT2ZBQm1rQUVZZzlxbnhtaWNxVXNtSFRBTy1IdHRPNFUtVDVUa1pCdG1DRU9idGxXMlg1Z1Z4WTFNMVREazdmblhza1RNa0M2R2U0d0FPTUNGSQ?oc=5",
-   "pubDate": "2026-12-05T18:15:00Z",
-   "description": "",
-   "source": "https://dailyasianage.com/",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
    "title": "3 Drone Defense Stocks To Watch In December 2026 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbEtIMGhrUmVpTnB0ajYxeUUtdmszX2JKd3plemYxZkExaDFaNThJSkJuV2trVXVUSzVMUUY1MmJnUi1LSHRCVnJUOFhpS0lneWhnX0Z1OGxQaUprYkFEcGl4VTYyM2dXUEFxNFFyWTFBa19OdU5mMGNUc1ZuSEMzWWNKVTVZSXNHSEN3TnhqZU0yNDFfTnY4OQ?oc=5",
    "pubDate": "2026-12-05T18:10:35Z",
@@ -205,18 +443,6 @@
    "topics": [
     "military",
     "consumer"
-   ],
-   "local": false
-  },
-  {
-   "title": "France Stands Up First Naval Drone Flotilla for Mine Warfare - The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbTBZaHh2UlJlanZDeTVZM1J6YzE3QVFMZXVzeEJvV1ZyWjlnYzJqUHRISTVHUGpBWW5qOF91VUpUbmdGeDdSTDRrMmpUajRObVBWdlYyNFhuZlpSZHNTMVV3MkhZMlJLSzBUZ2NEOU96dTJ4QjRtelh3WkVOYVA0YkNkd1I5eVRJeVJSaTFSN2VRRFhKWmd0dnZucHJnUGw50gGmAUFVX3lxTE9JaFRNUnkxbnMteDV5Mk9sQmY2ZzBOY3hKdTFSNzdzc0piTWNrZk1mRnRoU2JrU0pWVFVwczk4X1RMVWRYQ19EdVZKbjZiZDJHSlRaQlRlZEhYNmRudmF3MXl3c0UzakxfcGpaT29YZXJoLW1OaV9BVU82MUp3OTBEaVh3MGg2UGpIMjNRcktLQThrMEx1TnR4SENrcVBqT0E0QTNrTGc?oc=5",
-   "pubDate": "2026-12-05T18:10:28Z",
-   "description": "",
-   "source": "The Defense Post",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [
-    "military"
    ],
    "local": false
   },
@@ -253,21 +479,21 @@
    "local": false
   },
   {
-   "title": "Drone startup sets HQ in Buda - KXAN Austin",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXbWNjTHhtSEFhd3ZtQlUxdTJtNUp1QXdkd050ZUJ2VGJqUE0zSkx2TjlfdE5fMXZJdy1tbmhScnJ5elJnUjl2M2VwUEFRanhtUEV0THhjX1hUQlo5RmxXTHRfRmdMbkxUdnZGem1GeUpXNjRO?oc=5",
-   "pubDate": "2026-12-05T17:41:13Z",
+   "title": "India deploys snipers, drones, goats as ‘man-eater’ tiger escapes zoo enclosure - The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjY5elBOSzFYS3ZrTGFPZVJfRGVuQkZjNVJKRjJGdUtKMjhkODdKWlQxYWV6NDM3SVN2Q01NaURsR0FienRBVDdEZUhZSjJaZFJQSlhnOXlZMEF3NmVVUXZLSWN1aU1EZkVBcG9DX0gzYlFxVnpxYlV6N3dPZEZJTzQtaVd2TWhWVTNSbjJGYWROT0JBZ3Bscnh0Q0otS2ViOGx2UnhXcVlicDItbDU1SlZkc0p0d0lfRXZERQ?oc=5",
+   "pubDate": "2026-12-05T17:44:00Z",
    "description": "",
-   "source": "KXAN Austin",
+   "source": "The Straits Times",
    "feedLabel": "Drone headlines today (Google News)",
    "topics": [],
    "local": false
   },
   {
-   "title": "A Beach-Cleaning Drone Just Removed 8,900 Pieces of Plastic From West Michigan Shorelines - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnV6M0U2a25EQ3huRWJja2toN1N2dW9YaWFRcnRwUVc1Q3RjdTJvTzNZby1hNjhhS2xGZFVfNUh1UWNJUENjSXpicjdQSUlKYkwxeDlnRkl3ZThhOXQ5Q0MyVXBFcldSMThNUFJBUS1LMnF2Sm83cXlhZG5kUUFsemxYS1FQZFhHZi1mSzdmNVJrR2lFSURv?oc=5",
-   "pubDate": "2026-12-05T17:30:57Z",
+   "title": "Drone startup sets HQ in Buda - KXAN Austin",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXbWNjTHhtSEFhd3ZtQlUxdTJtNUp1QXdkd050ZUJ2VGJqUE0zSkx2TjlfdE5fMXZJdy1tbmhScnJ5elJnUjl2M2VwUEFRanhtUEV0THhjX1hUQlo5RmxXTHRfRmdMbkxUdnZGem1GeUpXNjRO?oc=5",
+   "pubDate": "2026-12-05T17:41:13Z",
    "description": "",
-   "source": "Yahoo",
+   "source": "KXAN Austin",
    "feedLabel": "Drone headlines today (Google News)",
    "topics": [],
    "local": false
@@ -302,40 +528,10 @@
    "pubDate": "2026-12-05T17:15:00Z",
    "description": "",
    "source": "Engadget",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "DJI (Google News)",
    "topics": [
     "consumer"
    ],
-   "local": false
-  },
-  {
-   "title": "Russian Drone Hits Christmas Tree On Ukrainian Square, Injures Kids - Radio Free Europe/Radio Liberty",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sbFJBX0Jjd1FtT2lTY2VXLXNYSnA2ZzNWV2FiUWVPV1JjdFdHTkhoNU51OTEyZTVOY3R2SG81bkNQUHdkZU9DcmN4TkxtQdIBUEFVX3lxTFBpZVRsXzVrTjkyZHQwVEZZZzRjOUF1T0lVQ0l5T253Z3BIRkRGSkxLQzNMdm1ZeXYxVjhFSk1ZWmRYRkFtY3lib1czdWVsRzh3?oc=5",
-   "pubDate": "2026-12-05T17:05:52Z",
-   "description": "",
-   "source": "Radio Free Europe/Radio Liberty",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "India deploys snipers, drones, goats in 'man-eater' tiger search - Dawn",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAyYUdwSHRFZGx3MmFzaHBGX2lLWDNHY2ZRZzZzWm5ySDAxVmFKb2dFZlhmMnc2SE5QenlHeDB5aDFnVWlRN09FNw?oc=5",
-   "pubDate": "2026-12-05T17:01:59Z",
-   "description": "",
-   "source": "Dawn",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Russian drone strike sets residential building ablaze in Pyriatyn, injures three - Ukrinform",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0RNaEVMbWRXWVJaNkVjYzdpc2pXckxtekZIbFVlQ1RHbURJS0U0SkFCT29icjYwamxWZ1FmaUxuMm5ENExKWm11U21FT2F3bXRpM0psYmRjTzdpRExrb0FNamk1VnVIZ3ViZkhUUnhxa1hzQTE1OHRJVmYteGxnMzJCbElWUTJSVldvZjdwY3pKNUpULTVCZzNzT1F1Q2ZmcUFmY2FVVlNCRC04MVcwai1QRHZ1c2VjTVl3bmYzdlJNQmJaOHNqS9IBzgFBVV95cUxNRTVWeXJFWUw1REdWSnFtTTVOc3kzQ1dMdWZQVC14cThfZEpiWmZnR1dxeXBfTVZEYkxPZkxTWGUtcU9waUszWHptQjI3cU11NDV6UVhhSEVSTkhrV093YUJqaWoyalVwZ0dfVGowNzlXNmJRSzd0WXV1OExaQi1tWTNrQ2JaeWNvZlN0ZzdqcE8tcWFwM0hrQ0QzbzlUcDc2RkJSTXhpYkhlNDhrX1p4X21fbmg0cUs3WTZNN2R1S1dsUFZfVmlYWmpFZ1ZlZw?oc=5",
-   "pubDate": "2026-12-05T17:01:00Z",
-   "description": "",
-   "source": "Ukrinform",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -348,36 +544,6 @@
    "topics": [
     "military"
    ],
-   "local": false
-  },
-  {
-   "title": "Ukraine reveals how many Russian drones were taken down in week - RBC-Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT25fc3VDblVfeHlNazFBa3FxS2h4Q0dFRkFTdkdxOXA1WnhEMUJCaURFZklleVlEamlUbldZUEZ0YlZwS2pMVi1TSjAwbHVNYWJVWnRoX1BRSnNWQTc2QXA2T0tVOHhSUkh2RlZkUXZ4Mk9xUVRIajJvN1hDWG1hZlYtNzZqOVZpRmtfbFpVcDlmRFZVaG13?oc=5",
-   "pubDate": "2026-12-05T16:40:18Z",
-   "description": "",
-   "source": "RBC-Ukraine",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Drone blast hits people gathered at Christmas tree in Ukraine - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnE3MUhLNUFTTXNncXMwVmp6c2lQYXB4MjBxX1h0SEVkY2dVLUluV0RLaUpWNGprQXRWRFFJcGd0WWRBaHEzNVNuU2V1czB0bXVyMUhPRUlPMHBFTVZ1bGR2czQzY3Azelo4eHBHRVZlenpPY2ExSTExdUJOb3lhV3BJLURuMDg5MzhEbHZ4V2l1Q1FMc2Y2dEc3N2xMYTA4R1ZuZEx0N3ZGN0NFakZ2Yg?oc=5",
-   "pubDate": "2026-12-05T16:37:55Z",
-   "description": "",
-   "source": "NBC News",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "SUN: Call 911 in Baltimore County? A police drone could get there first. - WBFF",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0dPa2FLZTRnS0pFMGU5QlVic3dNX3ZvLXNpTFhQVVhHeEF3S1pEMXBDX1ZHT3BBaUFBWm1vNjdHb29ndERLZmFtWjBkZHlwYmd5dHpjVk1WSTNEaW1FMW1oVE1mMFFob3FmNllGUmg1WG4xMEdGZ3J2TXBpMm5GcHlSbUlPRnJFRmR0YkJPeC1OQW9VTzVrOGdsOWY?oc=5",
-   "pubDate": "2026-12-05T16:34:57Z",
-   "description": "",
-   "source": "WBFF",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
    "local": false
   },
   {
@@ -405,22 +571,12 @@
    "local": false
   },
   {
-   "title": "\"Heavy casualties\": Ukrainian drones strike Russian Rubicon base for third time – video - Українська правда",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tQXJDWFFxOHpWYzZDZ1BGZjFRbGYxMmJRNDZieHczQlhWUHZWalpqZVphZEJFeDk1TmxiWkhtR3FsNzROZ2ZZVFRxZTBQd3dhbm1NbExWVlRhLXp1NmhLWVdrLUvSAXBBVV95cUxQZ0JrcHFxRG9hUEZIcUVaYktueDFWSWFTQXVlZDM3TG82TmN1LU9hd0l0VTl4NUJWV01OU0NGV2twS2hEQjcxNE9nNC00ZWpBNW1RZjFIMFlITEJXWGxrZnRRczlpNzJhcXVjQWE1MllG?oc=5",
-   "pubDate": "2026-12-05T16:14:00Z",
-   "description": "",
-   "source": "Українська правда",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
    "title": "Why do drone strikes outside recognized war zones raise questions about sovereignty and due process? - Britannica",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSC1JZmRzRkdvQ2Z0RDB2eTdDbWxCTzgxaDI3S3oybFIyd2NqeFhKNDBBdEJ2YTZicTBvcHNMWGo4MHJfQW5XNjVnQlBLaVR5QVBZSE5LeTNnYWs1RmJqQmxMZWRNV093OEN1WGVYbXVQTmFfeEh3a2drc0d1VXRud0dZa1ZBWkhSSHdmeHBnM0IxZldLU2FYUm0xeF9NdEtiR2lVcFUteFVISFIwS3ViRl9uX2ctb0xHT3VzSHZfWHU1b1ZsUkxlR0RaVjk?oc=5",
    "pubDate": "2026-12-05T16:06:32Z",
    "description": "",
    "source": "Britannica",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "Robotics (Google News)",
    "topics": [
     "robotics"
    ],
@@ -432,58 +588,10 @@
    "pubDate": "2026-12-05T16:05:50Z",
    "description": "",
    "source": "The Defence Blog",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Russian drone strikes evacuation vehicle in Donetsk region - Ukrinform",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1pRYVllWkc5OXh5Y0hwUVIxbWwzM3RfTUo5eVZpNVdjS2t3dUNBaDhuVElzX3RfZTNVbS02c3M2YlRsZi01V0JtMDJCX0RsdVJHTDdaSUZQRnVtTGRRN2Q3alNRTDNzSm1KcF9fZHBBSGRhbnpCdzZTdDlLSUV6clNJaUVMeTV6VlhJQzNmNmJZWXc3Zk55eXNtbG9wRGx0OVFjTmQ0V2VMal9D0gGyAUFVX3lxTE1Lc3laQ0hiX09DdUZIc1lJY1o0Y0p3RGJoRnI5RTBHRkt6VVpKOHN5Y0NmM0xIN2l4Rk9PcWxyZGdBeFhNUGNmTXktZFRlNlhRWDhkSlNFQnBjcDRyUC1yMmZMY3dqd2RMdHQtd25NWEdMTTFLY2hLMzJwQ0xkdmhXUGxtTjN1TF9jQWI5clFwZ292X0g3bUlzRXVQSWppM0dnVHNDeW9NMFVUVmg5U3V1ZXc?oc=5",
-   "pubDate": "2026-12-05T16:03:00Z",
-   "description": "",
-   "source": "Ukrinform",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN1pMOXJPcHc0ZWJyVXdKUzU0aWpTSzZ0OFZpLXpMdGRmZUxQVW0xLXhUek5TbjhKZG9rQU5sRFcwY0h2V2lLa1Y4a1RWZzYtSGp2ZzR4ck9qNFpYZF9LbzlSSmI0Z1R2RHoxV3QxZnVSRm5mNXRBM1BqYmZhazNUdVpjbEllOXh0VjJKSV9uZjdnSm56eVVyQkZsdEpwSTQ2Q0pDcXYxWW4tal9FQXZtWmJsZXZicXEwRENr?oc=5",
-   "pubDate": "2026-12-05T16:00:06Z",
-   "description": "",
-   "source": "NBC News",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Man arrested on multiple felony warrants after joint SWAT, drone operation - WHIO TV",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRmlmMjVyVG9jY05ubTdnbVJRTGxQdDcyeGFMbmFBYklTdzk5VDFwOW5JZENCUkVzS0x5ZmQtR0dOOUlJM1E3MERUZGxBX2p2TFZESXdmcDlRWDA5LXpWN282b1BqdE11aHJ6NU5HbUFTbWJ0Q0hUbHJnN2lpZDJSN1A0eGI2Q2RFOE1pR3V1a253cXFvS09URHQtbWRZdHh1ZHhzaldENnY4a1BHTUEwV1NJdTZJbnN2VUpNOVhvMTNnQdIB1gFBVV95cUxPdHQ3eG12MDR6cmlrYXdPUlE4alF3SWxsUXJnRGNZeldvSFhoa1ByZmxNU21hOGc0ZFY0bjFJbjc0TzZ6OENILVNIUVJGUTdTUmhPUlFHY2lMNTU5cEdfaWtwekpLQ1paLVFGNVRvQ3hadkVlQUhrdVVLQzREREp2Z1BkemxUZC04d2F4S1hVZGlPd3lRbnhseFF3ajlpZWtiLWwtZE5CY1FRYVRzLWY0UThVT2V1RTZQN01URE11SGtSWXBmc2dxbDRlUDE1OTF3VnQwOGR3?oc=5",
-   "pubDate": "2026-12-05T15:36:22Z",
-   "description": "",
-   "source": "WHIO TV",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia - The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHpfMmczcEtUdHMzMEdQWXUybGJWZXBHUy1NN091V0lwVl9hbU9nVlpwQi1KU01vM2JncUotcEFZdnc1ZEx4TGFGS2VteWxjSnhnY1VWUWw3VVpHbDYzY2JBYnhtVHJ4UGlha2EzZXVhXy1mVmRrcXgwWlJRNHF5T1dLTnNyOF84RWhyNEYtaHJnNF9OV0lEYjZHX1dibFVuRlNPWklSdjEyQXVELVJ4Vl9PaThwdjhTcjg1VS13?oc=5",
-   "pubDate": "2026-12-05T15:34:00Z",
-   "description": "",
-   "source": "The Guardian",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "Overnight on December 5, two jet-powered drones attacked Zakarpattia - local authorities - Ukranews",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbXhtNzM4aUoteW80MFVpT0dGQVoyejl3eFA0blItSFk1RExMQjZOcS1VUFR3Y0tWVW90UEFvdWVTZzNmX2tuaVZ5d09wX1ZhMVNnVV9hMXpwTzB5UFpjaFpudkRkS3dMSEdNcnF3SUNUX0YzLVdjajcxZmlDc2dCUGFJbGowTkJISUFTdGR4LUdfdWUtOXZub0RQVmowazdKNmUwVGF1enFkOWF2UUlmQTd3ZkVleWdIMkZDUFNiLXhKS1XSAcgBQVVfeXFMUG5GYkxMdFhRS2F0N1E5RGZ0bGZ2MHJpckhyaU9NQ0diUmF0Z19aeExKa0labEFXZFZpX1VKYTc2bkJTZllBODF4WTliYUJ5d1FDQXdoWVl4ZmFCYXBRcUdUQXVBUkJEem8wX0wzLVh6NnZ6aC12ZGwzdkNWSUNjWE1FYS1hWms4VUw3eHA1aXQtcGJDeWpvaWhrTk9Cbkh6MWUxZFZMZXZZMWNESVQwa3l3ejlkQnlzN1dyOURRbVd0NjVLMUE2M0s?oc=5",
-   "pubDate": "2026-12-05T15:26:54Z",
-   "description": "",
-   "source": "Ukranews",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
+   "feedLabel": "Military (Google News)",
+   "topics": [
+    "military"
+   ],
    "local": false
   },
   {
@@ -499,12 +607,12 @@
    "local": false
   },
   {
-   "title": "NOPD Drones Took 240 Calls in a Month, and 41 Needed No Officer - DroneXL",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWRLZW5XM3BiSUpPS0s4b05wNnUzdlRoRVBzRko2M0tnUDlmLUR6dHk2Z0lnb0U1UGQxTUhVOU1fRFVIYUhJbWJUcUFya253bFY2QmxFUnZnZDI2azRvN1YyeVFKSlVaZnVSc1NvTDJTZ0NJLXBGX29xMXZVTkoxNkdtTk5PeDBIUG9MM0FoYnFsSWM1TEFN?oc=5",
+   "title": "NOPD Drones Took 240 Calls in a Month, and 41 Needed No Officer",
+   "link": "https://dronexl.co/2026/12/05/nopd-drones-240-calls-irvine-menorah-baltimore-county-dundalk/",
    "pubDate": "2026-12-05T15:13:00Z",
    "description": "NOPD drones took 240 calls in a month, 41 needing no officer. Irvine's DFR drone helped find a menorah vandalism suspect; Baltimore County adds Dundalk.",
    "source": "DroneXL",
-   "feedLabel": "Drone headlines today (Google News)",
+   "feedLabel": "DroneXL",
    "topics": [
     "laws"
    ],
@@ -519,26 +627,6 @@
    "feedLabel": "Georgia drone (Google News)",
    "topics": [],
    "local": true
-  },
-  {
-   "title": "SALTZMAN: Delivery drones, droids and deep data - Toronto Sun",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaHR6X0NRWTBJWGppcXRWNWVvb3lxVU1XMEc2Zi12azdEMXI4YzZsZkxnbWpLTG9fZDZTTHpnbm1qeGZYeXZBay1SV0U3dWx1YlpVTmlPWnFBWi1OaG1GLWVuNWp6aXZJUTJtd0FxRHBoWDM3R1NjRGVWRklWaGZpQkI5WXRuazVId0hGWHJhWGE1YmlXWnVRSUNSX3hSNTNhNDhCSVRLYThnM3RXaGNLMElTMlc?oc=5",
-   "pubDate": "2026-12-05T15:06:52Z",
-   "description": "",
-   "source": "Toronto Sun",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
-  },
-  {
-   "title": "K-Bob Custom Application Connects Farmers with Drone Technology - Radio Monmouth, IL",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU0tRSUVkcUNfTk50VUswVUtUYk5xWWJoS3dqdWhidG1CSlRjOG5MSlpsVF9SUHQ4a1doaWUxUThoRHNwMV9uRFhUOG9iMzJFajI3bjhqNnNhQzFpR3BvTTBTTERYbUtWb0NJbGRUWFRsTmpQaXE5dE5TV3hORUNhaVp3UDlJSkZDSWtLU3J6Y1lTNmYxYkpn?oc=5",
-   "pubDate": "2026-12-05T15:03:45Z",
-   "description": "",
-   "source": "Radio Monmouth, IL",
-   "feedLabel": "Drone headlines today (Google News)",
-   "topics": [],
-   "local": false
   },
   {
    "title": "Saw drone delivery was available and HAD to try it out. # drones #deliveryservice #cool ...",
@@ -647,14 +735,14 @@
    "local": false
   },
   {
-   "title": "Aviation leaders say Gorman Field drone site near Grand Forks is safe - Grand Forks Herald",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXItVjBWdnB1N3FjMzF0VHNKNTVEdy0wSVd4YmlhMzFrTkkzeWpPOUxhU3RMcjYzWnMxNWdSTE1FTWlMUGV4WkpkM01fYlYtMDBFRG1rMVFTTEFST1hvMXgzaUxtdk9pLXZTV0w5c2std1J2TUVJNXM5QnU3bDcwZ1JXR1lRME1GcHNHY0FhQlFBQXVHNHFLM2xHWlBGTktLeWV4eU5LUFVpQjdmcVNWaFhEQQ?oc=5",
-   "pubDate": "2026-12-05T13:03:23Z",
+   "title": "Military Personnel To Earn Points For Hitting And Destroying Jet-Powered Drones Defense Ministry - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc3FxR2xpVjBhdzRqT0paMzFWNHgxU0tpcWoxM1NwQmRqM2Z4eFVUMFc1R3VnZTVSS1FfTXVhdTV3bC1ESk1neml5cUVoR05fUHZ2NFlDNHV6U0ZyWmxDYVFkMVpkRkpvaS1xU0VPTloteXlzTUhPQm9STGx6MDk0ZDQyMGF3RXNxMUo5dE14THZ3NFhXdW9OVTRZVGs0T1U5Y0taVHhiaGNUTEdFbDNYWC01alcxU1NpdjRUZ2pFQW15cjBk?oc=5",
+   "pubDate": "2026-12-05T13:05:30Z",
    "description": "",
-   "source": "Grand Forks Herald",
-   "feedLabel": "Laws & politics (Google News)",
+   "source": "Mena FN",
+   "feedLabel": "Military (Google News)",
    "topics": [
-    "laws"
+    "military"
    ],
    "local": false
   },
@@ -712,6 +800,7 @@
    "source": "DroneXL",
    "feedLabel": "DroneXL",
    "topics": [
+    "consumer",
     "laws"
    ],
    "local": false
@@ -789,42 +878,6 @@
    "local": false
   },
   {
-   "title": "“God Bless the USA Military”: US Forces Destroy Another Iranian Sea Drone in the Strait of Hormuz - The Union Star",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkhhd1RTX1paMVRIQm9YWFFXcVJEdVIwcVZ2RUVZQlVVTFE2WlN6VDM3NnNWUHEtMThpWlFlenpkMm1wVmxORm9iY0hUSEFvQl84Y0tmMTRhcVp1MjhaX0wzS3JWdzkxWld4bFdTeV9xdEQ4QnkwcGF0SHp6VGVYc2pTZVF6QUNKNDFsLUJvNjRBZS1SZTRHdldkVHdpSms5UldCdHJYc2pob1FhVWNzQ0szUXhLZXlpSnRWazBPMjNkQQ?oc=5",
-   "pubDate": "2026-12-05T07:25:35Z",
-   "description": "",
-   "source": "The Union Star",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
-  },
-  {
-   "title": "EU Disburses €1.79B to Ukraine for Drones, Ammunition and Air Defense - Defense Mirror",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNU8wSm16SlVKS20wVkNfWTlEb255bEx0M1E0em9ZMnltM3I0WkdEc19tZDFCRDByYjNhdGxnNFhnSzJnN1lnYjJpZUNCaGtiOG1SdE9pMzFVNmt2eDYwMWVHdjRxam04MXpBWnZqN0R3UVZLUnBxRXBKQlZ2TXdya19uVEs2MnEzWWV3eldveWR4ejRhb0NudThIUmF2Rlkxd2trX2hrbHZ6Sm1t?oc=5",
-   "pubDate": "2026-12-05T07:10:05Z",
-   "description": "",
-   "source": "Defense Mirror",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
-  },
-  {
-   "title": "Yoon’s 23-Year Sentence Over Pyongyang Drones: The Defense’s Case - 최보식의언론",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xbWJJeVpqQVAzZGhFZU5MdnplRXJVOEptaUUwTExkYVZlSmxwY2xST1o1Ymk5aXkyM29kQ2JQM2V1Rzc0akZBSXFtWU1tT29SbFhBLU16VkxmUkVGSHZETElhNmHSAWhBVV95cUxNTWRaMnU3a3dfQVk2cldaY2FVbVVubW9vYlJZTmpMVGtCZ3RHM3VZTEltMUstRFVNTmNST2JLWDBiRmgzenE5SlBnMEVPWktCWnUtbm5NN3FSVXZFaEpVRjEyX3YyUTFUUw?oc=5",
-   "pubDate": "2026-12-05T06:26:05Z",
-   "description": "",
-   "source": "최보식의언론",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
-  },
-  {
    "title": "Potensic Atom 3 drone review: credible challenger to DJI dominance - The Irish Times",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcjdZT0xnVFhGUDlfUURvTk9HRVB0V2VoUE9Ga1JYOHUwN1dJLWJ6NWlSZ3ZWZlpQMklDLVExYXZaaHJrX0loNTZGdHJjbmtFOXBBUGg3ZEYwaG9yM3pyaHp1S1RBNGl1ckJ4UXBBd2YtLXhDckZaRFRQYVZCV3pidDNtWTlwQlZmZHphUjRoc0NGUzVkNU8xdHA4NkRkSkV3R1ZtLWp3QmpGYXIyQS1yWDBqYjRLY3hDYUlONWRDb3ZEeFZyRU9ubGxPR2tiTGtzN0E?oc=5",
    "pubDate": "2026-12-05T06:03:45Z",
@@ -873,18 +926,6 @@
    "local": false
   },
   {
-   "title": "Generator Maker Soars on Counter-Drone Defense Agreement - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa3ZfcGw2Y2t4U1ppNTNhbVJlZ2NmX3JUZXB4b3BRWVVmS3p0UktuMnV1dlY5NVdtbW9WZmxwb3ZrcjIzOVdUb0hvZEM2SGlkVHRWLThIMU5RRkxDbDd5R04yWkxtYzZGVUNSTURiWWkyQmUxNU5vZGJocWs1SWxhWXVEOWx0V2xCNW9McWlNM1R0MW11SmlreEVGT2pFeGpNczROTmIteW1ic1VjRGdIczBSNkpEWXZjVGE0MzJId0p6RkVCenpoYmNNcTg0dUFUdUhNaFhPTQ?oc=5",
-   "pubDate": "2026-12-05T03:22:30Z",
-   "description": "",
-   "source": "The Globe and Mail",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
-  },
-  {
    "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico - 95.5 WSB",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXRUcUNTNUxuUElXeVVuSFlRTVNXMWxNYW5QdW5DclNLR3RIOVYzZlB5NmV0UXBMVUtvdHJBeGZ0ZWF5cmw4LVlKSUtycE1mX0NMZ1FFRTBHcE13VThqSVBkcUhPcU5jMVBzUmpIQWhaRmZSdmhUUEJZcjhRQkVqVzV6V1ZOWGhEX2lZ0gGfAUFVX3lxTE5PaFJSREFrZEZzcW44UG1zS1g5MjFUQ2FXb2JHTG13NW53a0dhZzNmS2sxRXRoeVFuVFdoQ0ZGMzVqbWpEVjFmZnVldkx3ekdIdHZMMnJwTXp1TXlNckktaXhQdF9FOXpJVjV6dkJPY2QzNEE2aUt4bmxUd081Y2VHR0RrZDV3SzJaZVItYm9mM1hkbm1EX1RBZTI4bjhJUQ?oc=5",
    "pubDate": "2026-12-05T02:55:00Z",
@@ -893,30 +934,6 @@
    "feedLabel": "Georgia drone (Google News)",
    "topics": [],
    "local": true
-  },
-  {
-   "title": "Russia Intensifies Winter Missile And Drone Barrage To Exhaust Ukraine’s Air Defenses - Analysis - Eurasia Review",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQVBUS2NoeGc2aFRuaDBKNUpQazg0MG5iVHN3RXRpLW1xb2dQUmZsN0J0ZGEtSnlmQkljNjJaeVZDWThhVFN6SUd1QnE5M09uZ1lvV3pXN2ZMSTRVblRtX0p3ZFNKTmwyZ0RqU1lmcE9yd0MzYTJlMFNRWExNNTV4S2ZSTlJFd09Zd3h1X1RUZmtFUHk5OVo2eEJ1Y1BYQU03cE91WTJFZk1sNjNlOHd1TDduM20wWFhnajYyUnZOaWFGdG1JODhIeA?oc=5",
-   "pubDate": "2026-12-05T02:29:00Z",
-   "description": "",
-   "source": "Eurasia Review",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
-  },
-  {
-   "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat - Axios",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WaFAzdFhZbElrSkhLSE9rck5FZnRmRE9XeURCVW5OWkhTWVVUd2FodFNfVzYzYTJBOTlDcDBEd1IzUk4weFlzYnJrdmI4YkNjbjMyQjBranF6a25fRmZ6ZlJyM2pLSWdYOUY4dw?oc=5",
-   "pubDate": "2026-12-05T02:23:48Z",
-   "description": "",
-   "source": "Axios",
-   "feedLabel": "Military (Google News)",
-   "topics": [
-    "military"
-   ],
-   "local": false
   },
   {
    "title": "Healdsburg Weighs July 4 Drone Show, Albertsons Opioid Payout, Villa Chanticleer, And SMART Site: Monday - Patch",
@@ -937,16 +954,6 @@
    "description": "",
    "source": "Now Georgia",
    "feedLabel": "Georgia drone (Google News)",
-   "topics": [],
-   "local": true
-  },
-  {
-   "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue the pilot | 11alive.com",
-   "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.11alive.com/article/news/nation-world/f-16-fighter-jet-went-down-strait-of-hormuz/507-12908cda-9387-4752-a08a-bc20396c6b7c&ct=ga&cd=CAIyGmU0YjVhMGQ2YTA2MzhlZDU6Y29tOmVuOlVT&usg=AOvVaw2MTFhPBtzV1TZx6Pq8GiM4",
-   "pubDate": "2026-12-05T00:19:11Z",
-   "description": "",
-   "source": "",
-   "feedLabel": "Alert: Atlanta Drone",
    "topics": [],
    "local": true
   },
@@ -978,7 +985,7 @@
    "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue the pilot, US official says - Audacy",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUVRlc1lXSWp2UTVwRXhJdnU0MldtaFFiVk9GNl9FWmZZTWxMRDhaNTY0bVBlQVdsc09udXNWWFRfVWF3WlZHTEllbDhHakJkVWpkWDM2d2poYkNoQ1pVTThnWFdFN084b0VTX1dLMzR5bjdLMjFHV3A1M0FDTWNtakJhZlhCbkF5NEdVYjBMbzNzQ1FKeENwY0lOSlZGeHQybTFuYWR2RjlvQQ?oc=5",
    "pubDate": "2026-12-04T23:48:00Z",
-   "description": "Atlanta Braves · Atlanta Falcons · Atlanta Hawks · Atlanta United · Nascar ... F-16 goes down over Strait of Hormuz and drone boat helps rescue the ...",
+   "description": "",
    "source": "Audacy",
    "feedLabel": "Atlanta drone (Google News)",
    "topics": [],
@@ -1012,6 +1019,18 @@
    "pubDate": "2026-12-04T23:01:08Z",
    "description": "",
    "source": "WFLA",
+   "feedLabel": "Laws & politics (Google News)",
+   "topics": [
+    "laws"
+   ],
+   "local": false
+  },
+  {
+   "title": "All 78 World Cup matches have counter-drone technology: White House official - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQl9JV0dhcGZsdVJMZHFWcFBkcl90Z0RlcElSaExnZS1TaTBxMnB5cW9TNXpaS0F0UFhNVVlNWVVnSE5EZy1Gclh6UmYwb3FXcl9HU2xjcjYtT3VIN1dlTkQzbUhNdGU0TXZSeFpPQWlhWVJhVXNlRmktVEVSZUJlQldUR29jc1hsQ3hfcFlPRjhSZVdCZllYc9IBngFBVV95cUxPWU4yd21CTU9YeE0tS2R1c0ZqcHU0Rlk5Wi1lbmVteE9mRThmU0U5eFhtR1pCMFozOHZ6X1FMcTRVcTF6SnRJQ0lzRGFyUFg1ZmFvWEpvVkdFOE80Z0p0M3lmV0lfeUp0T0tzdTl1OFlQUUV0dVBVdzR4cHFQOVlHbjhPMTZWRTc3QlFnd052MDlkOFM1SWhuUTF1dDQ5dw?oc=5",
+   "pubDate": "2026-12-04T22:52:18Z",
+   "description": "",
+   "source": "ABC News - Breaking News, Latest News and Videos",
    "feedLabel": "Laws & politics (Google News)",
    "topics": [
     "laws"
@@ -1086,7 +1105,6 @@
    "source": "DroneXL",
    "feedLabel": "DroneXL",
    "topics": [
-    "consumer",
     "laws"
    ],
    "local": false
@@ -1141,11 +1159,11 @@
    "local": false
   },
   {
-   "title": "Amazon prepares to launch drone delivery in Australia - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVF3OC15QkVHandvLVNrY3V5VVgtaUVVdkEtQnpCX1hZMXNYNFZnMF9xWFgyRUt6Q2lXeGVjSDRlZy1JMlRkNlNaVmE0N1NDNkxjOGk4M0VNY1A5UF9DLVh1eDRiYkJaUnBhOXlmWi1veXptel9wZGstUzM1ck1DWTFmZEYtQUo0UXEyXzFrUUMyVVNTdlExaDhsd0t4ZG8?oc=5",
+   "title": "Amazon prepares to launch drone delivery in Australia - FreightWaves",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUczNzBENUhDUkJVNDh4S2JGYk80T0tqcERjMXd2ekJ6MTB5Vy1wb243c1dkV3ppckRxclpOZkp5Yk9vaURVRTRSVGNrTDJJYmJRUGM3V21hYW9OSUQtX0VoT1VWVFRSbXFOcGxPeG5uUnFybThQNG9Oak9jSTEtd2NyRFdqM3lIRWljR3pybGc?oc=5",
    "pubDate": "2026-12-04T19:19:14Z",
    "description": "",
-   "source": "Yahoo Finance",
+   "source": "FreightWaves",
    "feedLabel": "Consumer use (Google News)",
    "topics": [
     "consumer"
@@ -1172,7 +1190,6 @@
    "source": "DroneXL",
    "feedLabel": "DroneXL",
    "topics": [
-    "consumer",
     "laws"
    ],
    "local": false
@@ -1397,18 +1414,6 @@
    "local": false
   },
   {
-   "title": "UN Condemns Drone Strike on Aid Workers’ Guesthouse in Sudan’s Nyala - The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RX2hlNDVNUm5xc1FMcHBzbU1GSGYteldzSTNHWnhvNVJUMnFFQXRvbS03V1NmakN3OWVtZDBBLXI0SkxiT3hzOUNZQkxqMHl2TTAzeC1LbVRhSUpZR19vWmFBWGpCZ2thTUZUOHRrQU5kN1FRRFRzdNIBfkFVX3lxTE8wemRwakdyS05PcWg3dl9kQnVmOFpoX0RNa2VjMVRMbEhmdFVuVHNCQ0tsdmxvNENuS3NTWW8ybVdBdEdLZUdfRDJVWlZxZUUwdEYtcEJUSVNjYUx1alJxR0dianJaVWtKbG50MVNFOGJsZE5QR3BWd1dDYTFIZw?oc=5",
-   "pubDate": "2026-12-04T16:00:19Z",
-   "description": "",
-   "source": "The Defense Post",
-   "feedLabel": "Robotics (Google News)",
-   "topics": [
-    "robotics"
-   ],
-   "local": false
-  },
-  {
    "title": "US Army to Field 35 VAMPIRE Counter-Drone Systems in Middle East - The Defense Post",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeV8wRkJzTFYyczNFaHNkQkdYTDdtZ1J1ejFEem1UZi02SXE1YTVGWS1YSjctR3p3b0w5NmZxOXNQOFpwWEtwTzZJc1NodEFnRFRDNmhsTWFHWGpsMEhJbEJhS2x3WC0xSWhMUmoyVmJiOVotRDQ2eFZpSEFjSF9MaV9LV2RTN2dtZkVv0gGLAUFVX3lxTFB5XzBGQnNMVjJzM0Voc2RCR1hMN21nUnV6MUR6bVRmLTZJcTVhNUZZLVhKNy1HendvTDk2ZnE5c1A4WnBYS3BPNklzU2h0QWdEVEM2aGxNYUdYamwwSElsQmFLbHdYLTFJaExSajJWYmI5Wi1ENDZ4VmlIQWNIX0xpX0tXZFM3Z21mRW8?oc=5",
    "pubDate": "2026-12-04T15:47:37Z",
@@ -1452,19 +1457,8 @@
    "source": "DroneXL",
    "feedLabel": "DJI (Google News)",
    "topics": [
-    "consumer"
-   ],
-   "local": false
-  },
-  {
-   "title": "Amazon adjusts drone flights out of Idaho facility; here’s how drone delivery works - Idaho Statesman",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ORy1HNDh4bG5vM0J1Wm1ONGxqcTFweGV1Z1ljUWZ4dXluU3JhbklTd21Qb3JLZ2ZKR1UtcFphc2NVWEZTU2s2ZmhKOVp1bW5QTkEtNW1OaXBhNTlERHBDMXE2TFBYY19BZm94Q2pmblc2OTJk0gF0QVVfeXFMT21PeWNIYmxyc2Q5eWZLV0pNOTZEOXc5MDN3UGg1YlNYQnhBc1JnRC1xbkZSdVhrWS1CUzc3QWE2M2g4T3ZhQnJ5Rk1OT3NJbGVrQUJxTU9CRjlPaVBHR25VY1A2ZmVfMEpWUW9uNHpKYUtwRWg?oc=5",
-   "pubDate": "2026-12-04T15:30:00Z",
-   "description": "",
-   "source": "Idaho Statesman",
-   "feedLabel": "Consumer use (Google News)",
-   "topics": [
-    "consumer"
+    "consumer",
+    "laws"
    ],
    "local": false
   },
@@ -1590,18 +1584,6 @@
    "local": false
   },
   {
-   "title": "Tulsa becomes first US city with FAA-accepted drone safety system to expand emergency flights - 2 News Oklahoma KJRH Tulsa",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcm9GNTZZYzRkSW1uQkdoY3B3aGFXdUZuQVQ0TlFfVlFzNW5ReVlRYzM2bTgxTmY0Mk5DRjJlQmNEeGd0LW1fQXlUNGpWYTdDbWI0UkNicy1LUGpIeEVRWlVrTWlGWXc5b2lJczdGTkNUdHZLSVR6LVBLMkFtR0ZWM0pLLWItQXI5V29iel93bW5IaXBCd1dHYUkzX3dfSmYzME5VZ1JQMmE4ODM0UlJTSTJtUmtKSFdXVFZBbzZiWjEzQWk4TDRUQzR0WktWTTJTc1BZ?oc=5",
-   "pubDate": "2026-12-04T12:32:37Z",
-   "description": "",
-   "source": "2 News Oklahoma KJRH Tulsa",
-   "feedLabel": "Laws & politics (Google News)",
-   "topics": [
-    "laws"
-   ],
-   "local": true
-  },
-  {
    "title": "InVeris Launches AR Counter-Drone and Drone Pilot Training Upgrades - DroneXL",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3U1NCMV94QjNoYktPeXhHNG9CdFMzQzFLeDBlUndGeXdnQVJiSEhTdWNZY19KbTg1MzBYZV9iaHBKVTVncWl3ZkVEV3VJUTJwazVuYkJET0poVmJOalhtNHBMbm8zZU1vZVJmcnRjckY5cTNHVllvNg?oc=5",
    "pubDate": "2026-12-04T12:25:00Z",
@@ -1660,18 +1642,6 @@
    "local": false
   },
   {
-   "title": "Kessari Launches SCOUT and APEX Autonomous Drone Modules - DroneXL",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CbWs1VHJ0X0I4cldDMk1ZYnctMW9HMVFRek9kSTNsMlJ6MDhVM1o0TnE5ZmkzalRRTkZpWUVJUUtXeGFma2pZM0dsLTJYU0VXSDZ1eTQ0UmUtd3NWQk1VOUpCSFZUZFUxejFlVHdodTZhV1RHNlJwb0ljTnY?oc=5",
-   "pubDate": "2026-12-03T19:41:00Z",
-   "description": "",
-   "source": "DroneXL",
-   "feedLabel": "DJI (Google News)",
-   "topics": [
-    "consumer"
-   ],
-   "local": false
-  },
-  {
    "title": "Flock Safety Cuts 28% of Staff, Makes Aerodome Its Own Drone Brand - DroneXL",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3NBSmdBRmhwdHREdnJocVh5VTZ6WF90YldRT3ZKV0pOR3c3UmM2VjFOdXFhOGRiaUY5bDRSZmdXcGQyRFp2RVhjNGNLMXg2cXktWHVndjgxT0pQRWk2eTlFelg5aU5wdmJuLXkzSC1NOE9zV0dublpndjNacW5ZeW5lZ01GVmpJWENXRlBtd2VqbXBIaUd0UTMxSQ?oc=5",
    "pubDate": "2026-12-03T19:35:00Z",
@@ -1706,6 +1676,18 @@
    "local": false
   },
   {
+   "title": "Unusual Machines Bets on FCC Ban Lifting US Drone Parts Share to 63% - DroneXL",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQndBSVpoQjY3UlV0cjljWmxEQXFwRExJWS1QOTdlLThWRTE4aWJXbEk0RjhnQnhBVFNHeWJvY2RQcm1XZW1QMjcwSVZaNWhyU2QyMjJtMDhBaFp1ZmVlaDRZQjhKN1NXMGI1cFVWTC1IT3lyaGJqb184TVUxWGlDNkpRS3FBWWZHRTloeDJYWDlEbUFNWkVsMFVB?oc=5",
+   "pubDate": "2026-12-03T18:37:00Z",
+   "description": "",
+   "source": "DroneXL",
+   "feedLabel": "DJI (Google News)",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
+  },
+  {
    "title": "Portugal Approves Commercial Drone Deliveries Over Densely Populated Urban Areas",
    "link": "https://dronelife.com/2026/12/03/portugal-urban-drone-delivery-speedbird/",
    "pubDate": "2026-12-03T18:16:11Z",
@@ -1713,18 +1695,6 @@
    "source": "DroneLife",
    "feedLabel": "DroneLife",
    "topics": [],
-   "local": false
-  },
-  {
-   "title": "France Expels Two Russians Who Flew a Drone Over Les Invalides - DroneXL",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjX0ZiN2RZVmJoellJdFh2ZFRfQ05sRVdQZnhDUzNDbEE2MXo5SWV0YU1KRzF4MmJTVUNMV1ZSY3BmLWJLSjJWOUY5NmlZSWNnVFZHbXFZcjNNTXJqYjA2VVZkR0VpWmpEaWQxZGFORXRmdVBab3dncHRR?oc=5",
-   "pubDate": "2026-12-03T18:08:00Z",
-   "description": "",
-   "source": "DroneXL",
-   "feedLabel": "DJI (Google News)",
-   "topics": [
-    "consumer"
-   ],
    "local": false
   },
   {
@@ -1736,6 +1706,26 @@
    "feedLabel": "DroneLife",
    "topics": [],
    "local": false
+  },
+  {
+   "title": "Drones Could Automatically Respond to Car Crashes Under New $4.75 Million Research Project",
+   "link": "https://dronelife.com/2026/12/03/drones-car-crash-response-uc-riverside/",
+   "pubDate": "2026-12-03T17:04:13Z",
+   "description": "UC Riverside receives $3.8 million in federal funding to develop an AI-driven emergency response system The University of California, Riverside (UCR) has received $3.8 million in federal funding to develop a drone-based emergency response system for automobile crashes. The project combines automated crash detection, drones as first responders, artificial intelligence (AI), and medical supply delivery. […] The post…",
+   "source": "DroneLife",
+   "feedLabel": "DroneLife",
+   "topics": [],
+   "local": false
+  },
+  {
+   "title": "Arvada residents to weigh in on Walmart drone delivery proposal Thursday - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZlRmSlZjNzVUV2NYb3ZzQTgycExlQjRLRFlrdnNuU01fU0dlTktoRFBaMEhtNXduYTk1dGtkUVg4blJIMFNfWmpremdFX0NzdEVHTGl1dUprSEVTajFQVF8wMWg0RzlJODhFbW9XQnY2TnhJSHRmTDN6X2tILVYwZks2aUxqLVlGYlNGZjI1Z01YUmlwUE5jZXJDTVp3TXhvT3p6VWV0bTFaUHJRbHdTSEd6WWIySllhc0IybmdBOGVxeDVhbDdMQndtcGJOTUdhSDdv?oc=5",
+   "pubDate": "2026-12-03T14:03:35Z",
+   "description": "",
+   "source": "NewsBreak: Local News & Alerts",
+   "feedLabel": "Atlanta drone (Google News)",
+   "topics": [],
+   "local": true
   },
   {
    "title": "Defence Minister announces 1,000-person shelter plan and says Greece is considering two anti-drone carriers - ProtoThema English",
@@ -1756,6 +1746,18 @@
    "feedLabel": "Georgia drone (Google News)",
    "topics": [],
    "local": true
+  },
+  {
+   "title": "Palladyne AI tests 300-drone swarm against jamming and aircraft losses",
+   "link": "https://dronedj.com/2026/12/02/palladyne-ai-swarmos-autonomous-drones/",
+   "pubDate": "2026-12-03T07:15:22Z",
+   "description": "Palladyne AI has just pushed autonomous drone swarming to a new milestone. The US-based technology company says its SwarmOS collaborative autonomy software successfully coordinated 300 virtual drones in a real-time simulation, allowing them to search for and track moving targets while adapting to aircraft losses, electronic warfare jamming and degraded communications. more…",
+   "source": "DroneDJ",
+   "feedLabel": "DroneDJ",
+   "topics": [
+    "consumer"
+   ],
+   "local": false
   },
   {
    "title": "Flock Safety lays off 28% of staff after its toughest year, and spins drones out as Aerodome - Dealroom",
@@ -1817,6 +1819,18 @@
    "source": "bsinews.id",
    "feedLabel": "Georgia drone (Google News)",
    "topics": [],
+   "local": true
+  },
+  {
+   "title": "Tulsa becomes first US city with FAA-accepted drone safety system to expand emergency flights - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNellpZ1lpZXQ4bDdlbm5aR29DeElOSm5La3M1bElud3JVMVJZQ0tGV0IyUFlOTV92dlpsZVV6bndXYUF6NnROVkdVR1BYWDk3NnVpUWpnMjlma2xWaEUwLVNLa3owZjRwS2dwMTlNdXZiSHV0dEtWSTVzenJWSGZNQTdjcEZNeEJMOUQ5VjEyRDNUajdCSnFYU2NMSmoxNVNTQkRJaWE5OWwyTUZRa1hsM1YtbXRkMUduQ1YybzZJTzMxVkpGWndfZ1RQLVBHbHR4cExnQzMzT0FUNHBfcXVrenk1eW04QnFCR1JndFRYQ3ZWSFFrR01sRzlCZw?oc=5",
+   "pubDate": "2026-12-02T21:55:05Z",
+   "description": "",
+   "source": "NewsBreak: Local News & Alerts",
+   "feedLabel": "Georgia drone laws (Google News)",
+   "topics": [
+    "laws"
+   ],
    "local": true
   },
   {
@@ -1904,11 +1918,11 @@
    "local": true
   },
   {
-   "title": "Georgia Power turns to advanced drones as winter storms threaten electricity supply - The Cool Down",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQngzZXdQUkdxeGl4N2lBVDAyTVRMRV9udVpMdllrUXVEMnFEenQ5VEgtclB5QmpySU81Wld4RWNzN0s1QU9LQnJodm5vdC1xNWM4RFdiUWJrMDhUYkNjcGQwakxfbUphdHZlNVhxNjNYOFdDRjhvV1hVdGd5U28wQWkxQ005QQ?oc=5",
+   "title": "Georgia Power turns to advanced drones as winter storms threaten electricity supply - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0liWGt2UTZuekVwZnlRQU9jRDh0X3FJbGVSa0czclZpVm9oQ0RCeFBaWnExb3ZzRmc4b2Z0VHFWSzVwT24xaUczZXVxSWNlQnNxbFUwaU9UTmdHRE5SS29rMzRwaXFubXJBbFRmbXJUSVllV3NfVUowLUhZYk5Ucm0xQ0Zwdzd3Q0dWaFRvdEhxbWJYZmpsR1R6VVllcUw4?oc=5",
    "pubDate": "2026-11-28T15:29:00Z",
    "description": "",
-   "source": "The Cool Down",
+   "source": "Yahoo",
    "feedLabel": "Georgia drone (Google News)",
    "topics": [],
    "local": true
@@ -1923,6 +1937,16 @@
    "topics": [
     "laws"
    ],
+   "local": true
+  },
+  {
+   "title": "Phones arrived at prison by drone. Feds say inmates used them in $1M scam - Cleveland.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWZTWEt1WDQwcWR5cV9vTzZCcTFQUjNwN2hiejIwRTFKLXlQWGtLZzhPMERJbmZfaHpVWU5IQzVtNzEtRnM3RDBWQXExaXJVRUo1M2w5WXd6QmZJUDh2SHRwYlBDRVZpR1pZbk5yYkw4bUd5WnBRd0VIcnZYbjhKZzNub2FDMTJZSHpmOVNoYk8yUDhYRTBYSGxwOTZqNnBPY3JibDYwS0MyWk1qV2xTeTZkeVIxUdIBygFBVV95cUxNTEgtWk9pc21rZll5b0NaV3RvQ0h2YklmcUZiVjFsbDV6UVBZV3Q4UE0xQ3dnR0ktQUdPT05sakxzQW94bHEzSm9tUy00MHUxQVM4Ml9lSjFod2p0QjFiVWwweU1iQ0oyUFFnNFJjdi1hUGQxOHdZdm5GaHRPbmVGN1pEclluaEppWTV4eDAwcXZ0WkpsSnh5dFM5bVlUb0dobUt1X1FLOUtTaEMzQmFsVTZ0VDdHWjdUemZicmFXYlpfcjRNU0Vha3hn?oc=5",
+   "pubDate": "2026-11-26T08:00:00Z",
+   "description": "",
+   "source": "Cleveland.com",
+   "feedLabel": "Georgia drone (Google News)",
+   "topics": [],
    "local": true
   },
   {
@@ -1942,16 +1966,6 @@
    "description": "",
    "source": "RNZ",
    "feedLabel": "Georgia drone (Google News)",
-   "topics": [],
-   "local": true
-  },
-  {
-   "title": "VIDEO: Amazon delivery drone slams into Michigan roof - FOX 5 Atlanta",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUFCYjA1QWFWc0Uxd0xrbk50NHNveURNSUh3OVFIUk53NmdZMzd1X3BVYnozdE1HY1FFTlVXbXlPdjZWeW9XSDI0bWt1SHhjWG5XSlgyakZJS011U2hRM0lGMXg1VFItcWV1SWx1STNZdVlhSHUxcjk2UTloNHI1WFZVQ3JHYlhTRzREcjZLYUw3MU0?oc=5",
-   "pubDate": "2026-11-24T08:00:00Z",
-   "description": "",
-   "source": "FOX 5 Atlanta",
-   "feedLabel": "Atlanta drone (Google News)",
    "topics": [],
    "local": true
   },
@@ -2074,6 +2088,16 @@
    "local": true
   },
   {
+   "title": "Army Tests Four Shotgun Loads Against Drones at Fort Benning - DroneXL",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTlBHdDYyRVpROHh3a2lEc2s4bzJCTFRiVWdDUkZmSlR1MWcxTmZwU2Vub0pndGxMRnZJZ2IwQXJEWWtUMEJBX0ZGYl9lU0F1WUV4TmxFQVp4YzVHM0IzUVhNYlVoTld0NVEzM19KVWF6Sml0c2hzbUQxTmM2VXBjT01DT29ISkVLLXFYNm9B?oc=5",
+   "pubDate": "2026-11-21T08:00:00Z",
+   "description": "",
+   "source": "DroneXL",
+   "feedLabel": "Georgia drone (Google News)",
+   "topics": [],
+   "local": true
+  },
+  {
    "title": "“We Got Gta6 Before Drone Arrests”: Gwinnett Police Make First Drone Arrest In Georgia - The Union Star",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNODNyTWNRdjFwcTlOcVpKQjA5OVRhUHFzcjI5cElObmQ0azRhbVBuWFdnRHhnVnFsa2dNb2lRcFlydF9ydW5FSnhkenZ4X0ZpZnNOQ1d1Zmg4OU14dm9pWVZkMGtsS1VhU3hISmgwMnBHNmNfTkFZSjVrc1JzOXkxcEtjLWdXalFLUFFmb1JDT2dKcWc3REh6MmM4R25RWUdCTk50RjZONHFXaS11THBlV2gyMA?oc=5",
    "pubDate": "2026-11-21T08:00:00Z",
@@ -2136,22 +2160,12 @@
    "local": true
   },
   {
-   "title": "Amazon launches Georgia's first Prime Air drone deliveries - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZDZuYkI1M3lnMlg0Z1RlV3p6bDZWZnZVZjFrd3hVOGVGU1BYVzI5dFJsekRJeXlyb3NkTEotMkU5U1MyMlEtV2pGMHJxaWl2V3VjVXR5cjUwbm5yNjRmWjVpX0R0YUliaGFHT3FJdFZmcTVfSmVyN2NqNE1RN2tzQk9Vc1p6eDB4QlY3TjZtUGs5TVBGQXh4SkY0RmM?oc=5",
+   "title": "USC celebrates Rivalry Week with annual Tiger Burn, first drone show - WCIV",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQdF9WTTlHM2Q4Tl9RY0o1WjRsR2M5QVpDbE5lT2d0VFFBbEwtOTVWdGJzZFdnZEhaTWVYSF9pVWtXSVlUc1dFUUdtbkozSVBxcVdjR3ZWR091MWJVN0otVnl1Nm93MmxLZ1pNdnNsVTRWSGNGT2hWal8xc2oyS1ZxaUV0dzNwZjZUY1RlTVNTWHR3ajdFTkNUMGFQM3Jnb3B3YWdvcDVFODV1TGNndEpZRlg1MFdYT3dZbXpVdG9XY2VoNmo1TVltVGo1TWI1M1R5ZzQ4bGtCcXBfRElITUxEMVdCN3pJVk43b2hSeUhEbS12a3hXY2U2SHlpdWx4cmNmdTFjTTRrbVMwb3cxY0hXSngwbDRrZ1BvR3MxeGpKVnZkNGxEeFRmRmJB?oc=5",
    "pubDate": "2026-11-19T08:00:00Z",
    "description": "",
-   "source": "CBS News",
-   "feedLabel": "Georgia drone (Google News)",
-   "topics": [],
-   "local": true
-  },
-  {
-   "title": "Drone Video Shows Huge Fire Burning in Northeast Alabama - The Weekly Times",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV0NTQWxPYnZOd3o5eEhfOXAteVJlbGpXVUtWanZpYWkyNDB1ZGxNOS1CZ3lHNGFzSnBvY1ZVdFZIbUdhQnV4dUNscDJ5Ui12dGZMNTBTWHVqRVdJQjRlLVJjc1ZHZnpqVVpJWnFhaUpYc1o1NV9uLXZmMV9OSVhxNUV4LXdpeUpMN3FVUy1MbFNRb3VRcktLcWZHdThLc256ckZRV2J6UFpUcjQ2dWNrYzRiVUpYSDVvZ1M1Nk9rQ2FoY2lzM0QwWE5IUFpwU1V1U3NDcXRkbjJwZTQ?oc=5",
-   "pubDate": "2026-11-19T08:00:00Z",
-   "description": "",
-   "source": "The Weekly Times",
-   "feedLabel": "Georgia drone (Google News)",
+   "source": "WCIV",
+   "feedLabel": "Atlanta drone (Google News)",
    "topics": [],
    "local": true
   },
@@ -2243,16 +2257,6 @@
    "pubDate": "2026-11-10T08:00:00Z",
    "description": "",
    "source": "CBS News",
-   "feedLabel": "Atlanta drone (Google News)",
-   "topics": [],
-   "local": true
-  },
-  {
-   "title": "Drone and missile attacks wound 9 in Ukraine as country prepares for talks with Russia and US - WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQejhUNndyZDNsZDAweGxuSVRITjlfa1diQ2szQVVNeUR1SnVEd0xoUkV5eS1CQkJ6aExoSlc5MXdCWXRnWVlXcF9wdzNBTmZfYmhmVGtIREpGbnhrak95YXM0aUctcFBGaDdSMUp3VFR1aXBaY1NYWnlTb1lXSk9fWnRrSkR5aUhIWnJVa21qWUtneUFZZFRadEFBNTZiQ1NudGlOdHVfZmlQR2pKaXJ2dmhLMmJDTHg3T0JfRGZmTUUxdTJhdFRZa2JXcllmdw?oc=5",
-   "pubDate": "2026-11-07T08:00:00Z",
-   "description": "",
-   "source": "WPLG Local 10",
    "feedLabel": "Atlanta drone (Google News)",
    "topics": [],
    "local": true
