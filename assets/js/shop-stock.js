@@ -4,8 +4,8 @@
 window.PQ_STOCK = {
  "mini3": "out",
  "neo": "out",
- "rc-n2": "out",
- "rc-n3": "out"
+ "rc-n2": "hide",
+ "rc-n3": "hide"
 };
 window.PQ_PRICES = {
  "axis-springs": 19,

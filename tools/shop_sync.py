@@ -34,10 +34,8 @@ SCHEMA = "https://schema.org/"
 # The A1's Offer has no name of its own.
 OFFERS = {
     ("a1", None): ["a1"],
-    ("item-mini3", "Mini 3 with RC-N1"): ["mini3"],
-    ("item-neo", "Neo Three-Battery Combo"): ["neo"],
     ("item-rc2", "RC 2"): ["rc2"],
-    ("item-rc-n", "RC-N1"): ["rc-n1"], ("item-rc-n", "RC-N2"): ["rc-n2"], ("item-rc-n", "RC-N3"): ["rc-n3"],
+    ("item-rc-n", "RC-N1"): ["rc-n1"],
     ("item-mini4pro-arms", "Per arm"): ["mini4pro-arm-front-left", "mini4pro-arm-front-right",
                                         "mini4pro-arm-rear-left", "mini4pro-arm-rear-right"],
     ("item-mini5pro-arms", "Front arm"): ["mini5pro-arm-front-left", "mini5pro-arm-front-right"],
@@ -49,13 +47,19 @@ OFFERS = {
     ("item-mini4pro-case", "Case"): ["mini4pro-case"],
     ("item-mini4pro-batteries", "Full set"): ["mini4pro-batteries"],
     ("item-mini4pro-batteries", "Single battery"): ["mini4pro-battery"],
+    ("item-mini4pro-batteries", "Plus battery"): ["battery-plus"],
+    ("item-mini4pro-batteries", "Charging hub"): ["charging-hub"],
+    ("item-propellers", "Mini 3 pair"): ["prop-pair-mini3"],
+    ("item-propellers", "Mini 3 Pro pair"): ["prop-pair-mini3pro"],
+    ("item-propellers", "Mini 4 Pro pair"): ["prop-pair-mini4pro"],
+    ("item-inspire2-drop-kit", "Drop kit"): ["inspire2-drop-kit"],
     ("item-gimbal-dampers", "Pair"): ["gimbal-dampers"],
 }
 # The shop's product ids (window.PQ_EDITS keys) -> their anchor in the markup, for the condition switch.
 PRODUCT_ANCHORS = {"a1": "a1", "mini3": "item-mini3", "neo": "item-neo", "rc2": "item-rc2", "rc-n": "item-rc-n",
                    "m4arms": "item-mini4pro-arms", "m5arms": "item-mini5pro-arms", "m3arms": "item-mini3-arms",
                    "batt": "item-mini4pro-batteries", "case": "item-mini4pro-case", "springs": "item-axis-springs",
-                   "dampers": "item-gimbal-dampers"}
+                   "dampers": "item-gimbal-dampers", "props": "item-propellers", "inspire2-drop": "item-inspire2-drop-kit"}
 START = "<!-- WARD listings markup: written by tools/shop_sync.py from assets/js/shop-listings.js -->"
 END = "<!-- /WARD listings markup -->"
 BRANDS = ("DJI", "Antigravity", "HPRC", "Insta360", "Autel", "Potensic", "Holy Stone")
@@ -98,20 +102,30 @@ def offer_spans(html: str):
 def listings_markup(listings: list, stock: dict) -> str:
     graph = []
     for p in listings:
-        sku, opt, price = p["opts"][0][0], p["opts"][0][1], p["opts"][0][2]
+        opts = [o for o in p["opts"] if len(o) > 2 and o[2] is not None]
+        if not opts:
+            continue  # no price yet: off the page, so off Google too
         images = [SITE + p["img"]] + [SITE + "assets/images/shop/" + g for g in p.get("gallery", [])[1:]]
         brand = next((b for b in BRANDS if p["name"].lower().startswith(b.lower())), "")
         desc = (p.get("blurb") or p["name"]).rstrip(". ") + "."
         if p.get("fits"):
             desc += " Fits " + ", ".join(p["fits"]) + "."
         desc += " In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010."
-        offer = {"@type": "Offer", "price": f"{float(price):.2f}", "priceCurrency": "USD",
-                 "availability": SCHEMA + ("OutOfStock" if stock.get(sku) == "out" else "InStock"),
-                 "itemCondition": SCHEMA + ("NewCondition" if (p.get("cond") or "New") == "New" else "UsedCondition"),
-                 "url": PAGE_URL + "#" + p["anchor"],
-                 "seller": {"@id": PAGE_URL + "#shop"}, "availableAtOrFrom": {"@id": PAGE_URL + "#shop"}}
-        if opt and opt != p["name"]:
-            offer["name"] = opt
+        offers = []
+        for sku, opt, price in ((o[0], o[1], o[2]) for o in opts):
+            if stock.get(sku) == "hide":
+                continue
+            offer = {"@type": "Offer", "price": f"{float(price):.2f}", "priceCurrency": "USD",
+                     "availability": SCHEMA + ("OutOfStock" if stock.get(sku) == "out" else "InStock"),
+                     "itemCondition": SCHEMA + ("NewCondition" if (p.get("cond") or "New") == "New" else "UsedCondition"),
+                     "url": PAGE_URL + "#" + p["anchor"],
+                     "seller": {"@id": PAGE_URL + "#shop"}, "availableAtOrFrom": {"@id": PAGE_URL + "#shop"}}
+            if opt and opt != p["name"]:
+                offer["name"] = opt
+            offers.append(offer)
+        if not offers:
+            continue
+        offer = offers[0] if len(offers) == 1 else offers
         item = {"@type": "Product", "name": p["name"], "description": desc, "image": images,
                 "url": PAGE_URL + "#" + p["anchor"], "category": "Drone parts > " + (p.get("cat") or "Accessories"),
                 "offers": offer}

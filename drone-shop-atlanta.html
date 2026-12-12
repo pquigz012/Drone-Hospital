@@ -319,6 +319,48 @@ nav .mnav-btn span{background:#e8eaf0!important}
 .d-inbox li{padding-left:22px;position:relative}
 .d-inbox li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
 @media (max-width:980px){.drones-h{margin-top:-24px}.drones-h h2{font-size:32px}.drones-h p{font-size:17px}#drone-grid{grid-template-columns:1fr;gap:14px;margin-bottom:20px}#drone-grid .card{min-height:170px}#drone-grid .card-ph{width:42%;padding:10px}#drone-grid .card-tx{padding:16px 14px 40px 0}#drone-grid .card-name{font-size:24px}#drone-grid .card-sub{font-size:15px}#drone-grid .card-price{font-size:22px}#drone-grid .card-more{right:14px;bottom:12px}.d-inbox{grid-template-columns:1fr}}
+
+/* Shop organizer: sidebar (category + drone model) and sections */
+.shop{display:grid;grid-template-columns:232px minmax(0,1fr);gap:40px;align-items:start;margin-top:26px;padding-bottom:110px}
+.side{position:sticky;top:86px;max-height:calc(100vh - 100px);overflow:auto}
+.side-g{margin-bottom:26px}
+.side h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sub);margin:0 0 8px 12px}
+.side-l{display:flex;flex-direction:column;gap:2px}
+.side-l button{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:9px 12px;border-radius:10px;font:600 16px var(--f);color:var(--navy);cursor:pointer}
+.side-l button:hover{background:var(--soft)}
+.side-l button:focus-visible{outline:2px solid var(--navy);outline-offset:1px}
+.side-l button.on{background:var(--navy);color:#fff}
+.side-l button i{font-style:normal;font-size:14px;font-weight:600;opacity:.65}
+.side-l button[disabled]{opacity:.35;cursor:default}
+.side-in{display:flex;align-items:center;gap:10px;padding:9px 12px;font:600 16px var(--f);color:var(--navy);cursor:pointer}
+.side-in input{width:20px;height:20px;accent-color:var(--navy)}
+.shop-n{font-size:16px;color:var(--sub);margin:0 0 14px}
+#grid[data-grouped]{display:block;padding-bottom:0}
+.aisle{margin-bottom:48px;scroll-margin-top:90px}
+.aisle-t{font-size:30px;margin:0 0 16px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.shop-none{padding:40px 0;color:var(--sub)}
+#grid.flat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#grid.flat .aisle:not([hidden]),#grid.flat .cards{display:contents}
+#grid.flat .aisle-t{display:none}
+#grid.flat .shop-none{grid-column:1/-1}
+.card[hidden],.aisle[hidden]{display:none!important}
+@media (max-width:1100px){#grid.flat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){#grid.flat{gap:14px}}
+@media (max-width:560px){#grid.flat{gap:10px}}
+@media (max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){
+ .shop{display:block;margin-top:14px;padding-bottom:70px}
+ .side{position:sticky;top:58px;z-index:20;max-height:none;overflow:visible;background:#fff;margin:0 -18px 16px;padding:10px 18px 8px;border-bottom:1px solid var(--line)}
+ .side-g{margin:0 0 8px}.side h3{display:none}
+ .side-l{flex-direction:row;overflow-x:auto;gap:8px;scrollbar-width:none;padding-bottom:2px}
+ .side-l::-webkit-scrollbar{display:none}
+ .side-l button{width:auto;flex:none;border:2px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px}
+ .side-l button.on{border-color:var(--navy)}
+ .side-in{padding:2px 2px 0;font-size:15px}
+ .aisle-t{font-size:24px}.cards{gap:14px}
+}
+@media (max-width:560px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 </style>
 </head>
 <body>
@@ -354,14 +396,21 @@ nav .mnav-btn span{background:#e8eaf0!important}
       <span class="btn">See details</span>
     </div>
   </div>
-  <div class="drones-h" id="drones"><h2>Brand new DJI drones</h2><p>Sealed in the box, straight from DJI.</p></div>
-  <div id="drone-grid"></div>
 </div>
 </div>
 <div class="wrap" id="shelf">
-  <div class="parts-h"><h2><span class="s-d">Parts</span><span class="s-x">Parts &amp; stocking stuffers</span></h2></div>
-  <div class="chips" role="group" aria-label="Shop by drone"><button type="button" data-f="all" class="on">All</button><button type="button" data-f="Mini 3">Mini 3</button><button type="button" data-f="Mini 3 Pro">Mini 3 Pro</button><button type="button" data-f="Mini 4 Pro">Mini 4 Pro</button><button type="button" data-f="Mini 5 Pro">Mini 5 Pro</button></div>
-  <div id="grid" data-skip-a1></div>
+  <div class="parts-h"><h2><span class="s-d">Shop</span><span class="s-x">Drones, parts &amp; stocking stuffers</span></h2></div>
+  <div class="shop" id="shop">
+    <aside class="side" aria-label="Sort the shop">
+      <div class="side-g"><h3>Category</h3><div class="side-l" id="f-cat" role="group" aria-label="Category"></div></div>
+      <div class="side-g"><h3>Drone model</h3><div class="side-l" id="f-model" role="group" aria-label="Drone model"></div></div>
+      <label class="side-in"><input type="checkbox" id="f-instock"> In stock now</label>
+    </aside>
+    <div class="shop-main">
+      <p class="shop-n" id="shop-n" aria-live="polite"></p>
+      <div id="grid" data-grouped></div>
+    </div>
+  </div>
 </div>
 
 <section class="order-sec" id="order"><div class="wrap order-grid">
@@ -386,13 +435,15 @@ nav .mnav-btn span{background:#e8eaf0!important}
     <select id="f-item" name="item" required>
           <optgroup label="New">
             <option value="a1" data-price="1450">Antigravity A1 Essential Bundle · $1,450</option>
-            <option value="mini3" data-price="449">DJI Mini 3 with RC-N1 (new, sealed) · $449</option>
-            <option value="neo" data-price="349">DJI Neo Three-Battery Combo (new, sealed) · $349</option>
+            <option value="mini3-used" data-price="">DJI Mini 3, drone only (used) · price coming soon</option>
+            <option value="mini4pro" data-price="">DJI Mini 4 Pro with RC-N2 (new, sealed) · price coming soon</option>
+            <option value="mini3" data-price="">DJI Mini 3, drone only (new, sealed) · price coming soon</option>
+            <option value="neo" data-price="">DJI Neo Fly More Combo with RC-N3 (new, sealed) · price coming soon</option>
             <option value="gimbal-dampers" data-price="15">Gimbal rubber dampers, pair · $15</option>
           </optgroup>
           <optgroup label="Controllers (used)">
             <option value="rc2" data-price="399">DJI RC 2 · $399</option>
-            <option value="rc-n1" data-price="145">DJI RC-N1 · $145</option>
+            <option value="rc-n1" data-price="150">DJI RC-N1 (new, sealed) · $150</option>
             <option value="rc-n2" data-price="145">DJI RC-N2 · $145</option>
             <option value="rc-n3" data-price="145">DJI RC-N3 · $145</option>
           </optgroup>
@@ -414,14 +465,20 @@ nav .mnav-btn span{background:#e8eaf0!important}
             <option value="mini3pro-arm-rear-left" data-price="49">Mini 3 Pro arm, rear left · $49</option>
             <option value="mini3pro-arm-rear-right" data-price="49">Mini 3 Pro arm, rear right · $49</option>
           </optgroup>
-          <optgroup label="Repair parts (used)">
+          <optgroup label="Small parts (used)">
             <option value="axis-springs-kit" data-price="39">Front arm axis springs, kit of 2 + tools · $39</option>
             <option value="axis-springs" data-price="20">Front arm axis spring, single · $20</option>
+            <option value="prop-pair-mini3" data-price="10.99">Propeller pair, Mini 3 · $10.99</option>
+            <option value="prop-pair-mini3pro" data-price="11.99">Propeller pair, Mini 3 Pro · $11.99</option>
+            <option value="prop-pair-mini4pro" data-price="11.99">Propeller pair, Mini 4 Pro · $11.99</option>
           </optgroup>
           <optgroup label="Batteries and cases (used)">
             <option value="mini4pro-batteries" data-price="299">Mini 4 Pro charging set: 3 batteries + hub · $299</option>
             <option value="mini4pro-battery" data-price="119">Mini 4 Pro battery, single · $119</option>
+            <option value="battery-plus" data-price="99.99">Plus battery, 3850 mAh (Mini 3 / 3 Pro / 4 Pro) · $99.99</option>
+            <option value="charging-hub" data-price="59.99">Two-way charging hub with cable · $59.99</option>
             <option value="mini4pro-case" data-price="100">Mini 4 Pro hard case, HPRC 2300 · $100</option>
+            <option value="neo-case" data-price="">DJI Neo carrying case, STARTRC (new) · price coming soon</option>
           </optgroup>
           <option value="other" data-price="">Something else (tell us below)</option>
         </select>
@@ -544,61 +601,33 @@ nav .mnav-btn span{background:#e8eaf0!important}
     },
     {
       "@type": "Product",
-      "name": "DJI RC-N1 / RC-N2 / RC-N3 Remote Controller (used)",
+      "name": "DJI RC-N1 Remote Controller (new, sealed)",
       "brand": {
         "@type": "Brand",
         "name": "DJI"
       },
-      "description": "Used DJI RC-N1, RC-N2 and RC-N3 controllers in stock in Atlanta.",
+      "description": "Brand new, sealed DJI RC-N1 controller in stock in Atlanta. Uses your phone as the screen. Comes with USB-C and Android (Micro-USB) phone cables. For the DJI Mini 3 and Mini 3 Pro.",
       "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-rc-n",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "RC-N1",
-          "price": "145.00",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "itemCondition": "https://schema.org/UsedCondition",
-          "url": "https://pq-robotics.com/drone-shop-atlanta.html#shelf",
-          "seller": {
-            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
-          },
-          "availableAtOrFrom": {
-            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
-          }
+      "offers": {
+        "@type": "Offer",
+        "name": "RC-N1",
+        "price": "150.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-rc-n",
+        "seller": {
+          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
         },
-        {
-          "@type": "Offer",
-          "name": "RC-N2",
-          "price": "145.00",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/OutOfStock",
-          "itemCondition": "https://schema.org/UsedCondition",
-          "url": "https://pq-robotics.com/drone-shop-atlanta.html#shelf",
-          "seller": {
-            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
-          },
-          "availableAtOrFrom": {
-            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "RC-N3",
-          "price": "145.00",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/OutOfStock",
-          "itemCondition": "https://schema.org/UsedCondition",
-          "url": "https://pq-robotics.com/drone-shop-atlanta.html#shelf",
-          "seller": {
-            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
-          },
-          "availableAtOrFrom": {
-            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
-          }
+        "availableAtOrFrom": {
+          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
         }
-      ],
-      "image": "https://pq-robotics.com/assets/images/shop/used/rc-n.jpg"
+      },
+      "image": [
+        "https://pq-robotics.com/assets/images/shop/used/rc-n.jpg",
+        "https://pq-robotics.com/assets/images/shop/new/rcn1-cable-micro-usb.jpg",
+        "https://pq-robotics.com/assets/images/shop/new/rcn1-cable-usb-c.jpg"
+      ]
     },
     {
       "@type": "Product",
@@ -779,12 +808,12 @@ nav .mnav-btn span{background:#e8eaf0!important}
     },
     {
       "@type": "Product",
-      "name": "DJI Mini 4 Pro Intelligent Flight Battery and Two-Way Charging Hub (used)",
+      "name": "DJI Mini 4 Pro / Mini 3 Batteries and Two-Way Charging Hub (used)",
       "brand": {
         "@type": "Brand",
         "name": "DJI"
       },
-      "description": "Used DJI Mini 4 Pro batteries, fit Mini 4 Pro and Mini 3 Pro. Full set with three batteries, two-way charging hub and USB-C cable, or a single battery.",
+      "description": "Used DJI batteries and charging hub in stock in Atlanta. Standard Mini 4 Pro battery (BWX140, 2590 mAh) for the Mini 4 Pro and Mini 3 Pro; Intelligent Flight Battery Plus (BWX162, 3850 mAh) for the Mini 3, Mini 3 Pro and Mini 4 Pro; two-way charging hub with cable.",
       "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini4pro-batteries",
       "offers": [
         {
@@ -816,9 +845,42 @@ nav .mnav-btn span{background:#e8eaf0!important}
           "availableAtOrFrom": {
             "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
           }
+        },
+        {
+          "@type": "Offer",
+          "name": "Plus battery",
+          "price": "99.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini4pro-batteries",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Charging hub",
+          "price": "59.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini4pro-batteries",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          }
         }
       ],
-      "image": "https://pq-robotics.com/assets/images/shop/used/mini4pro-batteries.jpg"
+      "image": [
+        "https://pq-robotics.com/assets/images/shop/used/mini4pro-batteries.jpg",
+        "https://pq-robotics.com/assets/images/shop/new/battery-plus.jpg"
+      ]
     },
     {
       "@type": "Product",
@@ -844,51 +906,75 @@ nav .mnav-btn span{background:#e8eaf0!important}
     },
     {
       "@type": "Product",
-      "name": "DJI Mini 3 with RC-N1 Remote Controller (new)",
+      "name": "DJI Mini 3 / Mini 3 Pro / Mini 4 Pro Propellers, pair (used)",
       "brand": {
         "@type": "Brand",
         "name": "DJI"
       },
-      "description": "Brand new, sealed DJI Mini 3 with the RC-N1 controller, in stock in Atlanta. 4K HDR video, under 249 g, up to 38 minutes per battery, true vertical shooting.",
-      "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini3",
-      "offers": {
-        "@type": "Offer",
-        "name": "Mini 3 with RC-N1",
-        "price": "449.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/OutOfStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "url": "https://pq-robotics.com/drone-shop-atlanta.html#drones",
-        "seller": {
-          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+      "description": "Used DJI propeller pairs (one CW and one CCW) in stock in Atlanta, for the Mini 3, Mini 3 Pro and Mini 4 Pro.",
+      "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-propellers",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Mini 3 pair",
+          "price": "10.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-propellers",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          }
         },
-        "availableAtOrFrom": {
-          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+        {
+          "@type": "Offer",
+          "name": "Mini 3 Pro pair",
+          "price": "11.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-propellers",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Mini 4 Pro pair",
+          "price": "11.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-propellers",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          }
         }
-      },
-      "image": [
-        "https://pq-robotics.com/assets/images/shop/new/mini3.jpg",
-        "https://pq-robotics.com/assets/images/shop/new/mini3-folded.jpg",
-        "https://pq-robotics.com/assets/images/shop/new/mini3-box.jpg"
-      ]
+      ],
+      "image": "https://pq-robotics.com/assets/images/shop/new/props.jpg"
     },
     {
       "@type": "Product",
-      "name": "DJI Neo Three-Battery Combo (new)",
-      "brand": {
-        "@type": "Brand",
-        "name": "DJI"
-      },
-      "description": "Brand new, sealed DJI Neo Three-Battery Combo, in stock in Atlanta. 135 g, 4K video, palm takeoff, follows you, no controller needed. Three batteries (about 54 minutes of flying), two-way charging hub, propeller guards, spare propellers, gimbal protector and USB-C cable.",
-      "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-neo",
+      "name": "DJI Inspire 2 Drop Kit (used)",
+      "description": "Used drop kit for the DJI Inspire 2, complete and tested, in stock in Atlanta.",
+      "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-inspire2-drop-kit",
       "offers": {
         "@type": "Offer",
-        "name": "Neo Three-Battery Combo",
-        "price": "349.00",
+        "name": "Drop kit",
+        "price": "59.99",
         "priceCurrency": "USD",
-        "availability": "https://schema.org/OutOfStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "url": "https://pq-robotics.com/drone-shop-atlanta.html#drones",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-inspire2-drop-kit",
         "seller": {
           "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
         },
@@ -896,11 +982,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
           "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
         }
       },
-      "image": [
-        "https://pq-robotics.com/assets/images/shop/new/neo.jpg",
-        "https://pq-robotics.com/assets/images/shop/new/neo-combo.jpg",
-        "https://pq-robotics.com/assets/images/shop/new/neo-box.jpg"
-      ]
+      "image": "https://pq-robotics.com/assets/images/shop/new/inspire2-drop-kit.jpg"
     },
     {
       "@type": "FAQPage",
@@ -1049,83 +1131,196 @@ nav .mnav-btn span{background:#e8eaf0!important}
     },
     {
       "@type": "Product",
-      "name": "DJI Mini 4 Pro Gimbal Protector (clear)",
-      "description": "Clear cover that holds the gimbal still and protects the camera in the bag. Take it off before flying. Fits Mini 4 Pro. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
+      "name": "Gimbal Covers",
+      "description": "Snap-on cover that holds the gimbal still and protects the camera while the drone is packed away. Pick your drone. Take it off before flying. Fits Mini 2, Mini 3, Mini 3 Pro, Mini 4 Pro, Mini 5 Pro. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
       "image": [
-        "https://pq-robotics.com/assets/images/shop/ward/mini-4-pro-gimbal-protector-1.jpg"
+        "https://pq-robotics.com/assets/images/shop/ward/gimbal-cover-mini4pro.jpg",
+        "https://pq-robotics.com/assets/images/shop/ward/gimbal-cover-mini5pro.jpg",
+        "https://pq-robotics.com/assets/images/shop/ward/gimbal-cover-mini3.jpg",
+        "https://pq-robotics.com/assets/images/shop/ward/mini-3-pro-gimbal-cover-white-1.jpg",
+        "https://pq-robotics.com/assets/images/shop/ward/gimbal-cover-mini2.jpg"
       ],
       "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-4-pro-gimbal-protector",
       "category": "Drone parts > Small parts",
-      "offers": {
-        "@type": "Offer",
-        "price": "29.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-4-pro-gimbal-protector",
-        "seller": {
-          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "29.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-4-pro-gimbal-protector",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 4 Pro (clear)"
         },
-        "availableAtOrFrom": {
-          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+        {
+          "@type": "Offer",
+          "price": "29.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-4-pro-gimbal-protector",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 5 Pro (clear)"
+        },
+        {
+          "@type": "Offer",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-4-pro-gimbal-protector",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 3 (clear)"
+        },
+        {
+          "@type": "Offer",
+          "price": "29.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-4-pro-gimbal-protector",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 3 Pro (white)"
+        },
+        {
+          "@type": "Offer",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-4-pro-gimbal-protector",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 2 (clear)"
         }
-      },
-      "brand": {
-        "@type": "Brand",
-        "name": "DJI"
-      }
+      ]
     },
     {
       "@type": "Product",
-      "name": "DJI Mini 3 Pro Gimbal Cover (white)",
-      "description": "Snap-on cover for the camera and gimbal while the drone is packed away. Take it off before flying. Fits Mini 3 Pro. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
-      "image": [
-        "https://pq-robotics.com/assets/images/shop/ward/mini-3-pro-gimbal-cover-white-1.jpg"
-      ],
-      "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-3-pro-gimbal-cover-white",
-      "category": "Drone parts > Small parts",
-      "offers": {
-        "@type": "Offer",
-        "price": "29.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-mini-3-pro-gimbal-cover-white",
-        "seller": {
-          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
-        },
-        "availableAtOrFrom": {
-          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
-        }
-      },
-      "brand": {
-        "@type": "Brand",
-        "name": "DJI"
-      }
-    },
-    {
-      "@type": "Product",
-      "name": "Gimbal Side Caps, Left + Right",
-      "description": "Replacement left and right side caps for the gimbal. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
+      "name": "Gimbal Side Caps",
+      "description": "Replacement side cap for the gimbal. Pick your drone and the side (left or right). Fits Mini 3, Mini 3 Pro, Mini 4 Pro. In stock at our Atlanta shop. Reserve online and pick up at 6059 Boylston Dr NE, Suite 010.",
       "image": [
         "https://pq-robotics.com/assets/images/shop/ward/gimbal-side-caps-1.jpg"
       ],
       "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-gimbal-side-caps",
       "category": "Drone parts > Small parts",
-      "offers": {
-        "@type": "Offer",
-        "price": "15.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-gimbal-side-caps",
-        "seller": {
-          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "12.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-gimbal-side-caps",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 3 · Left"
         },
-        "availableAtOrFrom": {
-          "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+        {
+          "@type": "Offer",
+          "price": "12.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-gimbal-side-caps",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 3 · Right"
+        },
+        {
+          "@type": "Offer",
+          "price": "12.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-gimbal-side-caps",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 3 Pro · Left"
+        },
+        {
+          "@type": "Offer",
+          "price": "12.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-gimbal-side-caps",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 3 Pro · Right"
+        },
+        {
+          "@type": "Offer",
+          "price": "17.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-gimbal-side-caps",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 4 Pro · Left"
+        },
+        {
+          "@type": "Offer",
+          "price": "17.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://pq-robotics.com/drone-shop-atlanta.html#item-gimbal-side-caps",
+          "seller": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "availableAtOrFrom": {
+            "@id": "https://pq-robotics.com/drone-shop-atlanta.html#shop"
+          },
+          "name": "Mini 4 Pro · Right"
         }
-      }
+      ]
     }
   ]
 }
@@ -1136,7 +1331,7 @@ nav .mnav-btn span{background:#e8eaf0!important}
    then the shop script. All three in this order. */
 (function () {
   var m = Math.floor(Date.now() / 60000);
-  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261204e'].forEach(function (src) {
+  ['assets/js/shop-stock.js?m=' + m, 'assets/js/shop-listings.js?m=' + m, 'assets/js/shop-new.js?v=20261211o'].forEach(function (src) {
     var t = document.createElement('script'); t.src = src; t.async = false; document.body.appendChild(t);
   });
 })();

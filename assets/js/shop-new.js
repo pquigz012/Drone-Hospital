@@ -15,25 +15,35 @@
             ['case', 'Drone case'], ['bag', 'Sling bag'], ['pad', 'Landing pad'], ['vbatt', 'Goggle battery'], ['lens', 'Lens kit'], ['sd', '256 GB card']],
       opts: [['a1', 'Essential Bundle', 1450]],
       notes: ['14-day returns, unopened', 'Antigravity warranty, we help with claims'] },
-    { id: 'mini3', anchor: 'item-mini3', cat: 'Drones', name: 'DJI Mini 3', sub: 'With the RC-N1 controller', price: 449, cond: 'New', tag: 'New · Sealed',
-      img: 'assets/images/shop/new/mini3.jpg', gallery: ['new/mini3.jpg', 'new/mini3-folded.jpg', 'new/mini3-box.jpg'],
-      fits: [], blurb: 'Brand new and sealed from DJI. A great first drone: light, folds small, shoots 4K.',
+    { id: 'mini3-used', anchor: 'item-mini3-used', cat: 'Drones', name: 'DJI Mini 3', sub: 'Drone only, with props and gimbal cover', price: null, cond: 'Used',
+      img: 'assets/images/shop/new/mini3-drone.jpg', fits: ['Mini 3'], blurb: 'Used DJI Mini 3, drone only. Comes with propellers and the gimbal cover.',
+      opts: [['mini3-used', 'Mini 3, drone only (used)', null]] },
+    { id: 'mini4pro', anchor: 'item-mini4pro', cat: 'Drones', name: 'DJI Mini 4 Pro', sub: 'With the RC-N2 controller', price: null, cond: 'New', tag: 'New · Sealed', ship: true,
+      img: 'assets/images/shop/new/mini4pro-rcn2.jpg', fits: ['Mini 4 Pro'], blurb: 'Brand new and sealed from DJI. Comes with the RC-N2 controller.',
+      opts: [['mini4pro', 'Mini 4 Pro with RC-N2', null]],
+      notes: ['Unopened, DJI warranty'] },
+    { id: 'mini3', anchor: 'item-mini3', cat: 'Drones', name: 'DJI Mini 3', sub: 'Drone only', price: null, cond: 'New', tag: 'New · Sealed', ship: true,
+      img: 'assets/images/shop/new/mini3-drone.jpg',
+      fits: ['Mini 3'], blurb: 'Brand new and sealed from DJI. Drone only. A great first drone: light, folds small, shoots 4K.',
       stats: [['4K HDR', 'Video'], ['38 min', 'Per battery'], ['<249 g', 'Folds small'], ['10 km', 'Video link']],
-      inbox: ['DJI Mini 3', 'RC-N1 controller', '1 flight battery', 'Spare propellers (pair)', 'Gimbal protector', '3 controller cables (USB-C, Lightning, Micro-USB)', 'USB-C to USB-C cable', 'Screwdriver and 6 spare screws'],
-      opts: [['mini3', 'Mini 3 with RC-N1', 449]],
+      opts: [['mini3', 'Mini 3, drone only', null]],
       notes: ['Unopened, DJI warranty', 'Vertical shooting for Reels and TikTok'] },
-    { id: 'neo', anchor: 'item-neo', cat: 'Drones', name: 'DJI Neo', sub: 'Three-Battery Combo', price: 349, cond: 'New', tag: 'New · Sealed',
+    { id: 'neo', anchor: 'item-neo', cat: 'Drones', name: 'DJI Neo', sub: 'Fly More Combo, with RC-N3 and 3 batteries', price: null, cond: 'New', tag: 'New · Sealed', ship: true,
       img: 'assets/images/shop/new/neo.jpg', gallery: ['new/neo.jpg', 'new/neo-combo.jpg', 'new/neo-box.jpg'],
-      fits: [], blurb: 'Brand new and sealed from DJI. Takes off from your hand and follows you. No controller needed, fly it from your phone.',
-      stats: [['135 g', 'Smallest DJI drone'], ['4K', 'Video'], ['54 min', 'Flight, 3 batteries'], ['Palm', 'Takeoff and landing']],
-      inbox: ['DJI Neo', '3 flight batteries', 'Two-way charging hub', 'Propeller guards (pair)', 'Spare propellers (pair) and 4 screws', 'Gimbal protector', 'USB-C to USB-C cable', 'Screwdriver'],
-      opts: [['neo', 'Neo Three-Battery Combo', 349]],
-      notes: ['Unopened, DJI warranty', 'Works without a controller', 'Wall charger not included (any USB-C charger works; DJI suggests 65 W)'] },
+      fits: ['Neo'], blurb: 'Brand new and sealed from DJI. Takes off from your hand and follows you. Comes with the RC-N3 controller, or fly it from your phone.',
+      stats: [['135 g', 'Smallest DJI drone'], ['4K', 'Video'], ['3', 'Batteries'], ['Palm', 'Takeoff and landing']],
+      opts: [['neo', 'Neo Fly More Combo', null]],
+      notes: ['Unopened, DJI warranty'] },
     { id: 'rc2', anchor: 'item-rc2', cat: 'Controllers', name: 'DJI RC 2 Controller', price: 399, cond: 'Used', img: IMG + 'used/rc2.jpg',
       fits: ['Mini 4 Pro', 'Air 3', 'Air 3S', 'Neo'], blurb: 'Built-in screen. No phone needed.', opts: [['rc2', 'RC 2', 399]] },
-    { id: 'rc-n', anchor: 'item-rc-n', cat: 'Controllers', name: 'DJI RC-N Controller', price: 145, cond: 'Used', img: IMG + 'used/rc-n.jpg',
-      fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro', 'Mini 5 Pro'], blurb: 'Uses your phone as the screen. Pick the one for your drone.',
-      opts: [['rc-n1', 'RC-N1 · Mini 3, Mini 3 Pro', 145], ['rc-n2', 'RC-N2 · Mini 4 Pro', 145], ['rc-n3', 'RC-N3 · Mini 4 Pro, Mini 5 Pro', 145]] },
+    { id: 'rc-n', anchor: 'item-rc-n', cat: 'Controllers', name: 'DJI RC-N1 Controller', price: 150, cond: 'New', tag: 'New · Sealed', img: IMG + 'used/rc-n.jpg',
+      gallery: ['used/rc-n.jpg', 'new/rcn1-cable-micro-usb.jpg', 'new/rcn1-cable-usb-c.jpg'],
+      fits: ['Mini 3', 'Mini 3 Pro'], blurb: 'Brand new and sealed. Uses your phone as the screen. Comes with USB-C and Android (Micro-USB) phone cables.',
+      opts: [['rc-n1', 'RC-N1', 150]] },
+    // RC-N2 / RC-N3: hidden for now (PQ_STOCK "hide"); WARD can put them back when restocked
+    { id: 'rc-n23', anchor: 'item-rc-n23', cat: 'Controllers', name: 'DJI RC-N Controller', price: 145, cond: 'Used', img: IMG + 'used/rc-n.jpg',
+      fits: ['Mini 4 Pro', 'Mini 5 Pro'], blurb: 'Uses your phone as the screen. Pick the one for your drone.',
+      opts: [['rc-n2', 'RC-N2 · Mini 4 Pro', 145], ['rc-n3', 'RC-N3 · Mini 4 Pro, Mini 5 Pro', 145]] },
     { id: 'm4arms', anchor: 'item-mini4pro-arms', cat: 'Arms', name: 'DJI Mini 4 Pro Arms', price: 59, cond: 'Used', img: IMG + 'used/mini4pro-arms.jpg',
       fits: ['Mini 4 Pro'], blurb: 'Motor included. Priced per arm.',
       opts: [['mini4pro-arm-front-left', 'Front left', 59], ['mini4pro-arm-front-right', 'Front right', 59], ['mini4pro-arm-rear-left', 'Rear left', 59], ['mini4pro-arm-rear-right', 'Rear right', 59]] },
@@ -43,17 +53,28 @@
     { id: 'm3arms', anchor: 'item-mini3-arms', cat: 'Arms', name: 'DJI Mini 3 Pro Arms', price: 49, from: true, cond: 'Used', img: IMG + 'used/mini3-arms.jpg',
       fits: ['Mini 3 Pro'], blurb: 'Motor included. Mini 3 Pro only, not the plain Mini 3.',
       opts: [['mini3pro-arm-front-left', 'Front left', 69], ['mini3pro-arm-front-right', 'Front right', 69], ['mini3pro-arm-rear-left', 'Rear left', 49], ['mini3pro-arm-rear-right', 'Rear right', 49]] },
-    { id: 'batt', anchor: 'item-mini4pro-batteries', cat: 'Power & cases', name: 'DJI Mini 4 Pro Batteries', price: 119, from: true, cond: 'Used', img: IMG + 'used/mini4pro-batteries.jpg',
-      fits: ['Mini 4 Pro', 'Mini 3 Pro'], blurb: 'Single battery, or the full set with the charging hub.',
-      opts: [['mini4pro-battery', '1 battery', 119], ['mini4pro-batteries', '3 batteries + hub', 299]] },
+    { id: 'batt', anchor: 'item-mini4pro-batteries', cat: 'Power & cases', name: 'DJI Mini 4 Pro / Mini 3 Batteries & Hub', price: 119, from: true, cond: 'Used', img: IMG + 'used/mini4pro-batteries.jpg',
+      gallery: ['used/mini4pro-batteries.jpg', 'new/battery-plus.jpg'],
+      fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'],
+      blurb: 'The standard Mini 4 Pro battery (BWX140, 2590 mAh) keeps a Mini 4 Pro under 249 g and also fits the Mini 3 Pro. The Plus (BWX162, 3850 mAh) flies longer and fits the Mini 3, Mini 3 Pro and Mini 4 Pro, but puts the drone over 249 g. The two-way hub charges three batteries one after another and comes with its cable (not for the Mini 5 Pro, which uses its own hub).',
+      opts: [['mini4pro-battery', 'Standard battery (Mini 4 Pro, Mini 3 Pro)', 119], ['battery-plus', 'Plus battery, 3850 mAh (Mini 3, 3 Pro, 4 Pro)', 99.99], ['charging-hub', 'Charging hub + cable', 59.99], ['mini4pro-batteries', '3 standard batteries + hub', 299]] },
     { id: 'case', anchor: 'item-mini4pro-case', cat: 'Power & cases', name: 'DJI Mini 4 Pro Hard Case', price: 100, cond: 'Used', img: IMG + 'used/mini4pro-case.jpg',
       fits: ['Mini 4 Pro'], blurb: 'HPRC 2300. Holds the drone, controller, batteries and hub.', opts: [['mini4pro-case', 'HPRC 2300', 100]] },
+    { id: 'neo-case', anchor: 'item-neo-case', cat: 'Power & cases', name: 'DJI Neo Carrying Case', price: null, cond: 'New', ship: true, img: IMG + 'new/neo-case-1.jpg', gallery: ['new/neo-case-1.jpg', 'new/neo-case-2.jpg', 'new/neo-case-3.jpg', 'new/neo-case-4.jpg'],
+      fits: ['Neo'], blurb: 'STARTRC case. Holds the Neo, the RC-N3 or RC-N2 controller, batteries and the charging hub. Not for the Neo 2.',
+      opts: [['neo-case', 'STARTRC case', null]] },
     { id: 'springs', anchor: 'item-axis-springs', cat: 'Small parts', name: 'Arm Axis Springs', price: 20, from: true, cond: 'Used', img: IMG + 'used/axis-springs.jpg',
       fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'], blurb: 'Front arm hinge shaft and spring.',
       opts: [['axis-springs', '1 axis', 20], ['axis-springs-kit', 'Kit: 2 axes + tools', 39]] },
     { id: 'dampers', anchor: 'item-gimbal-dampers', cat: 'Small parts', name: 'Gimbal Dampers', price: 15, cond: 'New', img: IMG + 'used/gimbal-dampers.jpg',
       fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'], blurb: 'The rubber mounts that keep the camera steady. Left and right pair.',
-      opts: [['gimbal-dampers', 'Pair', 15]] }
+      opts: [['gimbal-dampers', 'Pair', 15]] },
+    { id: 'props', anchor: 'item-propellers', cat: 'Small parts', name: 'Propeller Pairs', price: 10.99, cond: 'Used', img: IMG + 'new/props.jpg',
+      fits: ['Mini 3', 'Mini 3 Pro', 'Mini 4 Pro'], blurb: 'One pair is one CW and one CCW propeller. Pick your drone.',
+      opts: [['prop-pair-mini3', 'Mini 3', 10.99], ['prop-pair-mini3pro', 'Mini 3 Pro', 11.99], ['prop-pair-mini4pro', 'Mini 4 Pro', 11.99]] },
+    { id: 'inspire2-drop', anchor: 'item-inspire2-drop-kit', cat: 'Other', name: 'DJI Inspire 2 Drop Kit', price: 59.99, cond: 'Used', img: IMG + 'new/inspire2-drop-kit.jpg',
+      fits: ['Inspire 2'], blurb: 'Drop kit for the DJI Inspire 2. Complete and tested.',
+      opts: [['inspire2-drop-kit', 'Drop kit', 59.99]] }
   ];
   // WARD, the shop assistant (2026-12-04): items he listed from bulk orders (shop-listings.js) and which items are sold
   // out (shop-stock.js). He writes both files when the owner tells him about a sale or an order. The page never says
@@ -74,19 +95,25 @@
       return PRICES[o[0]] != null ? [o[0], o[1], Number(PRICES[o[0]])] : o;
     });
     if (!p.opts.length) return false;
-    var low = Math.min.apply(null, p.opts.map(function (o) { return o[2]; }));
+    var priced = p.opts.map(function (o) { return o[2]; }).filter(function (n) { return n != null; });   // null = price not set yet
+    var low = priced.length ? Math.min.apply(null, priced) : null;
     p.price = low;
-    if (p.opts.some(function (o) { return o[2] !== low; })) p.from = true;   // options at different prices: "From $…"
-    if (p.was && p.was <= p.price) delete p.was;
+    if (priced.some(function (n) { return n !== low; })) p.from = true;   // options at different prices: "From $…"
+    if (p.was && (p.price == null || p.was <= p.price)) delete p.was;
     return true;
   });
   (window.PQ_LISTINGS || []).forEach(function (x) {
     if (x && x.id && x.name && x.img && x.opts && x.opts.length && !P.some(function (p) { return p.id === x.id; })) {
       if (x.opts[0][2] == null) return;   // WARD keeps a new listing off the page until it has a price
-      x.fits = x.fits || []; P.push(x);
+      x.fits = x.fits || [];
+      var xp = x.opts.map(function (o) { return o[2]; }).filter(function (n) { return n != null; });   // several choices at different prices: "From $…"
+      x.price = Math.min.apply(null, xp); if (xp.some(function (n) { return n !== x.price; })) x.from = true;
+      P.push(x);
     }
   });
-  var optState = function (sku) { return STOCK[sku] === 'out' ? 'out' : 'in'; };
+  // Items marked ship: true are on their way to the shop: Coming soon until WARD marks them "in"
+  var SHIP = {}; P.forEach(function (p) { if (p.ship) p.opts.forEach(function (o) { SHIP[o[0]] = 1; }); });
+  var optState = function (sku) { return STOCK[sku] === 'out' || (SHIP[sku] && STOCK[sku] !== 'in') ? 'out' : 'in'; };
   var state = function (p) {   // out = every option sold out (Coming soon)
     return p.opts.every(function (o) { return optState(o[0]) === 'out'; }) ? 'out' : 'in';
   };
@@ -97,7 +124,8 @@
   var soonLast = function (a, b) { return (state(a) === 'out') - (state(b) === 'out'); };  // sold out go to the end
   var BY = {}; P.forEach(function (p) { BY[p.id] = p; });
   var money = function (n) { return '$' + n.toLocaleString('en-US', n % 1 ? {minimumFractionDigits: 2, maximumFractionDigits: 2} : {}); };
-  var priceLabel = function (p) { return (p.from ? 'From ' : '') + money(p.price); };
+  var priceLabel = function (p) { return p.price == null ? 'Price coming soon' : (p.from ? 'From ' : '') + money(p.price); };
+  var priceOf = function (n) { return n == null ? 'Price coming soon' : money(n); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
 
   var root = document.documentElement;
@@ -108,7 +136,7 @@
 
   function card(p) {
     var st = state(p);
-    return '<button type="button" class="card' + (p.price <= 39 && st !== 'out' ? ' small-gift' : '') + (st === 'out' ? ' soon' : '') + '"' + (p.anchor ? ' id="' + p.anchor + '"' : '') + ' data-id="' + p.id + '" data-fits="' + esc(p.fits.join('|')) + '" aria-haspopup="dialog">' +
+    return '<button type="button" class="card' + (p.price != null && p.price <= 39 && st !== 'out' ? ' small-gift' : '') + (st === 'out' ? ' soon' : '') + '"' + (p.anchor ? ' id="' + p.anchor + '"' : '') + ' data-id="' + p.id + '" data-fits="' + esc(p.fits.join('|')) + '" aria-haspopup="dialog">' +
       '<span class="card-ph"><img src="' + p.img + V + '" alt="" loading="lazy"></span>' +
       '<span class="card-tx">' + (st === 'out' ? '<span class="card-tag soon">Coming soon</span>'
         : '<span class="card-tag' + (p.cond === 'New' ? ' new' : '') + '">' + (p.tag || p.cond) + '</span>') +
@@ -119,21 +147,27 @@
   }
 
   // Render the cards (flat or grouped by category)
+  var CAT_ORDER = ['Drones', 'Controllers', 'Power & cases', 'Arms', 'Small parts'];
+  var CAT_NAME = { 'Power & cases': 'Batteries & cases' };
+  var catName = function (c) { return CAT_NAME[c] || c; };
+  var inShop = P.filter(function (p) { return !(grouped && document.getElementById('bundle') && p.id === 'a1'); });
+  var cats = CAT_ORDER.slice(); inShop.forEach(function (p) { if (cats.indexOf(p.cat) < 0) cats.push(p.cat); });
+  cats = cats.filter(function (c) { return inShop.some(function (p) { return p.cat === c; }); });
   if (grouped) {
-    var cats = [];
-    P.forEach(function (p) { if (cats.indexOf(p.cat) < 0) cats.push(p.cat); });
     grid.innerHTML = cats.map(function (c) {
-      return '<div class="aisle" data-cat="' + c + '"><h2 class="aisle-t">' + c + '</h2><div class="cards">' +
-        P.filter(function (p) { return p.cat === c; }).sort(soonLast).map(card).join('') + '</div></div>';
-    }).join('');
+      return '<section class="aisle" data-cat="' + esc(c) + '"' + (c === 'Drones' ? ' id="drones"' : '') + '><h2 class="aisle-t">' + esc(catName(c)) + '</h2><div class="cards">' +
+        inShop.filter(function (p) { return p.cat === c; }).sort(soonLast).map(card).join('') + '</div></section>';
+    }).join('') + '<p class="shop-none" hidden>Nothing here yet for that pick. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll check the back.</p>';
   } else {
     var dgrid = document.getElementById('drone-grid');
     var isDrone = function (p) { return p.cat === 'Drones'; };
     if (dgrid) dgrid.innerHTML = P.filter(function (p) { return isDrone(p) && p.id !== 'a1'; }).sort(soonLast).map(card).join('');
+    // Keep each kind together (controllers, arms, power & cases, small parts), Coming soon last within its kind
+    var order = []; P.forEach(function (p) { if (order.indexOf(p.cat) < 0) order.push(p.cat); });
     grid.innerHTML = P.filter(function (p) {
       if (dgrid && isDrone(p)) return false;
       return !grid.hasAttribute('data-skip-a1') || p.id !== 'a1';
-    }).sort(soonLast).map(card).join('');
+    }).sort(function (a, b) { return order.indexOf(a.cat) - order.indexOf(b.cat) || soonLast(a, b); }).map(card).join('');
   }
 
   // Detail content
@@ -145,7 +179,7 @@
     var opts = p.opts.length > 1 ? '<div class="d-lbl">Choose</div><div class="d-opts">' + p.opts.map(function (o, i) {
       var os = optState(o[0]);
       return '<button type="button" class="d-opt' + (i === pick0 && os !== 'out' ? ' on' : '') + (os === 'out' ? ' soon' : '') + '" data-v="' + o[0] + '" data-p="' + o[2] + '"' + (os === 'out' ? ' disabled' : '') + '>' + esc(o[1]) +
-        (p.from ? ' <b>' + money(o[2]) + '</b>' : '') + (os === 'out' ? '<small>Coming soon</small>' : '') + '</button>';
+        (p.from ? ' <b>' + priceOf(o[2]) + '</b>' : '') + (os === 'out' ? '<small>Coming soon</small>' : '') + '</button>';
     }).join('') + '</div>' : '';
     var fits = p.fits.length ? '<div class="d-lbl">Fits</div><div class="d-fits">' + p.fits.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' : '';
     var stats = p.stats ? '<div class="d-stats">' + p.stats.map(function (s) { return '<div><b>' + s[0] + '</b><span>' + s[1] + '</span></div>'; }).join('') + '</div>' : '';
@@ -159,10 +193,11 @@
       '<div class="d-media"><div class="d-big"><img src="' + p.img + V + '" alt="' + esc(p.name) + '"></div>' + gal + '</div>' +
       '<div class="d-info"><span class="card-tag' + (st === 'out' ? ' soon' : p.cond === 'New' ? ' new' : '') + '">' + p.cond + ' · ' + (st === 'out' ? 'Coming soon' : 'In stock') + '</span>' +
       '<h3 class="d-name">' + esc(p.name) + '</h3>' + (p.sub ? '<p class="d-sub">' + esc(p.sub) + '</p>' : '') +
-      '<div class="d-price"><b>' + money(p.opts[pick0][2]) + '</b>' + (p.was ? ' <s>' + money(p.was) + '</s> <em>Save ' + money(p.was - p.price) + '</em>' : '') + '</div>' +
+      '<div class="d-price"><b>' + priceOf(p.opts[pick0][2]) + '</b>' + (p.was ? ' <s>' + money(p.was) + '</s> <em>Save ' + money(p.was - p.price) + '</em>' : '') + '</div>' +
       '<p class="d-blurb">' + esc(p.blurb) + '</p>' + stats + inbox + opts + fits +
       (st === 'out' ? '<button type="button" class="btn d-go" disabled>Coming soon</button>' +
-        '<p class="d-fine">Sold out for now. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll tell you when it\'s back.</p>'
+        (p.ship ? '<p class="d-fine">On its way to the shop. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll tell you when it lands.</p>'
+          : '<p class="d-fine">Sold out for now. Call <a href="tel:+14044089063">(404) 408-9063</a> and we\'ll tell you when it\'s back.</p>')
         : '<button type="button" class="btn d-go">Reserve it</button>' +
         '<p class="d-fine">Nothing to pay now. Pick up at the shop.</p>') + notes + '</div>' + box + '</div>';
   }
@@ -227,7 +262,7 @@
         if (b.disabled) return;
         host.querySelectorAll('.d-opt').forEach(function (o) { o.classList.remove('on'); });
         b.classList.add('on'); chosen = b.getAttribute('data-v');
-        host.querySelector('.d-price b').textContent = money(+b.getAttribute('data-p'));
+        var dp = b.getAttribute('data-p'); host.querySelector('.d-price b').textContent = dp && dp !== 'null' ? money(+dp) : 'Price coming soon';
       });
     });
     Array.prototype.forEach.call(host.querySelectorAll('.d-th'), function (b) {
@@ -252,6 +287,62 @@
     if (e.key === 'Escape' && openCard) close();
     if ((e.key === 'Enter' || e.key === ' ') && e.target.hasAttribute && e.target.hasAttribute('data-open')) { e.preventDefault(); e.target.click(); }
   });
+
+  // Shop organizer (sidebar): category + drone model + in stock now, with counts that follow the other picks
+  var fCat = document.getElementById('f-cat'), fModel = document.getElementById('f-model'), fIn = document.getElementById('f-instock');
+  if (fCat && fModel && grouped) {
+    var MODEL_ORDER = ['Mini 2', 'Mini 3', 'Mini 3 Pro', 'Mini 4 Pro', 'Mini 5 Pro', 'Neo', 'Air 2S', 'Air 3', 'Air 3S', 'Mavic 3', 'Inspire 2'];
+    var modelOf = function (f) { return /^Mavic 3/.test(f) ? 'Mavic 3' : f; };   // Mavic 3 Classic / Cine / Pro list under Mavic 3
+    var models = [];
+    inShop.forEach(function (p) { p.fits.forEach(function (f) { var m = modelOf(f); if (models.indexOf(m) < 0) models.push(m); }); });
+    models.sort(function (a, b) {
+      var ia = MODEL_ORDER.indexOf(a), ib = MODEL_ORDER.indexOf(b);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
+    });
+    var pick = { cat: 'all', model: 'all' };
+    var fitsModel = function (p, m) { return m === 'all' || p.fits.some(function (f) { return modelOf(f) === m; }); };
+    var okStock = function (p) { return !fIn || !fIn.checked || state(p) !== 'out'; };
+    var shows = function (p, cat, model) { return (cat === 'all' || p.cat === cat) && fitsModel(p, model) && okStock(p); };
+    var count = function (cat, model) { return inShop.filter(function (p) { return shows(p, cat, model); }).length; };
+    var btn = function (v, label) { return '<button type="button" data-v="' + esc(v) + '">' + esc(label) + ' <i></i></button>'; };
+    fCat.innerHTML = btn('all', 'Everything') + cats.map(function (c) { return btn(c, catName(c)); }).join('');
+    fModel.innerHTML = btn('all', 'All models') + models.map(function (m) { return btn(m, m); }).join('');
+    var apply = function (scroll) {
+      [[fCat, 'cat'], [fModel, 'model']].forEach(function (g) {
+        g[0].querySelectorAll('button').forEach(function (b) {
+          var v = b.getAttribute('data-v'), n = g[1] === 'cat' ? count(v, pick.model) : count(pick.cat, v);
+          b.classList.toggle('on', v === pick[g[1]]); b.setAttribute('aria-pressed', v === pick[g[1]]);
+          b.querySelector('i').textContent = n; b.disabled = !n && v !== pick[g[1]];
+        });
+      });
+      if (mode === 'inline' && openCard) close();
+      var shown = 0;
+      grid.querySelectorAll('.card').forEach(function (c) {
+        var p = BY[c.getAttribute('data-id')], on = !!p && shows(p, pick.cat, pick.model);
+        c.hidden = !on; if (on) shown++;
+      });
+      grid.querySelectorAll('.aisle').forEach(function (a) { a.hidden = !a.querySelector('.card:not([hidden])'); });
+      grid.classList.toggle('flat', pick.model !== 'all' && pick.cat === 'all');   // one drone picked: its drone and parts in one grid
+      grid.querySelector('.shop-none').hidden = shown > 0;
+      var nEl = document.getElementById('shop-n');
+      if (nEl) nEl.textContent = shown + (shown === 1 ? ' item' : ' items') +
+        (pick.model !== 'all' ? ' for the ' + pick.model : '') + (pick.cat !== 'all' ? ' in ' + catName(pick.cat) : '');
+      if (scroll) {
+        var top = document.getElementById('shop').getBoundingClientRect().top;
+        if (top < 0 || top > innerHeight * 0.6) window.scrollTo({ top: scrollY + top - 80, behavior: 'smooth' });
+      }
+    };
+    [[fCat, 'cat'], [fModel, 'model']].forEach(function (g) {
+      g[0].addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b || b.disabled) return;
+        var v = b.getAttribute('data-v');
+        pick[g[1]] = pick[g[1]] === v ? 'all' : v;   // clicking the one already picked unpicks it
+        apply(true);
+      });
+    });
+    if (fIn) fIn.addEventListener('change', function () { apply(false); });
+    apply(false);
+  }
 
   // Shop-by-drone chips
   Array.prototype.forEach.call(document.querySelectorAll('.chips button'), function (b) {
@@ -290,22 +381,22 @@
   function pick(v) { if (sel) { sel.value = v; total(); sel.closest('form').classList.add('picked'); } }
   if (sel) {
     // WARD's listings join the dropdown; sold-out items can't be picked
-    var mine = P.filter(function (p) { return p.ward; });
-    if (mine.length) {
-      var g = document.createElement('optgroup'); g.label = 'Just in';
-      mine.forEach(function (p) {
-        p.opts.forEach(function (o) {
-          if (sel.querySelector('option[value="' + o[0] + '"]')) return;
-          var op = document.createElement('option'); op.value = o[0]; op.setAttribute('data-price', o[2]);
-          op.textContent = (o[1] && o[1] !== p.name ? p.name + ', ' + o[1] : p.name) + ' · ' + money(o[2]);
-          g.appendChild(op);
-        });
+    // Any product option not already in the dropdown (WARD's listings, new items) joins a group named for its kind
+    var groups = {}, other = sel.querySelector('option[value="other"]');
+    P.forEach(function (p) {
+      p.opts.forEach(function (o) {
+        if (sel.querySelector('option[value="' + o[0] + '"]')) return;
+        var home = { 'Controllers': 'Controllers (used)', 'Power & cases': 'Batteries and cases (used)', 'Small parts': 'Small parts (used)' }[p.cat];
+        var g = groups[p.cat] || (home && sel.querySelector('optgroup[label="' + home + '"]'));
+        if (!g) { g = document.createElement('optgroup'); g.label = p.cat; sel.insertBefore(g, other && other.parentNode === sel ? other : null); }
+        groups[p.cat] = g;
+        var op = document.createElement('option'); op.value = o[0]; op.setAttribute('data-price', o[2] == null ? '' : o[2]);
+        op.textContent = (o[1] && o[1] !== p.name ? p.name + ', ' + o[1] : p.name) + ' · ' + (o[2] == null ? 'price coming soon' : money(o[2]));
+        g.appendChild(op);
       });
-      var other = sel.querySelector('option[value="other"]');
-      sel.insertBefore(g, other && other.parentNode === sel ? other : null);
-    }
+    });
     Array.prototype.slice.call(sel.options).forEach(function (op) {
-      var s = STOCK[op.value];
+      var s = STOCK[op.value] === 'hide' ? 'hide' : optState(op.value);
       if (s === 'hide') { op.remove(); return; }
       if (PRICES[op.value] != null) {
         op.setAttribute('data-price', PRICES[op.value]);
