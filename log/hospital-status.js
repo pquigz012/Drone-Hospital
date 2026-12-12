@@ -11,15 +11,15 @@
   var TEXT_BODY = "Hi PQ Robotics, I've got a drone that needs a look. ";
   var TZ = "America/New_York";   // the shop's clock, whatever time zone the visitor is in
 
-  // Must match the app's schedule (2026-10-24): tech on site Mon–Fri 9 AM–6 PM,
+  // Must match the app's schedule (2026-12-11, matches Google): Mon–Thu 9 AM–5:30 PM, Fri 10 AM–4 PM,
   // weekends closed. staff = the old front-desk hours, no longer on the schedule.
   var SCHEDULE = [
     { staff: null, tech: null },        // Sun closed
-    { staff: null, tech: [540, 1080] }, // Mon 9–6
-    { staff: null, tech: [540, 1080] },
-    { staff: null, tech: [540, 1080] },
-    { staff: null, tech: [540, 1080] },
-    { staff: null, tech: [540, 1080] }, // Fri 9–6
+    { staff: null, tech: [540, 1050] }, // Mon 9–5:30
+    { staff: null, tech: [540, 1050] },
+    { staff: null, tech: [540, 1050] },
+    { staff: null, tech: [540, 1050] }, // Thu 9–5:30
+    { staff: null, tech: [600, 960] },  // Fri 10–4
     { staff: null, tech: null },        // Sat closed
   ];
   var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];

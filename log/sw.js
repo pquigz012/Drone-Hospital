@@ -1,6 +1,6 @@
 // Keeps the app working offline. Tries the network first so updates show up,
 // and falls back to the saved copy with no signal. GitHub backup calls are never cached.
-const CACHE = "pq-log-v20";
+const CACHE = "pq-log-v21";
 const SHELL = ["./", "index.html", "app.js?v=19", "app.css?v=17", "manifest.webmanifest", "icon-180.png", "icon-192.png"];
 
 self.addEventListener("install", (e) => {
