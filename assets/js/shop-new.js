@@ -111,9 +111,8 @@
       P.push(x);
     }
   });
-  // Items marked ship: true are on their way to the shop: Coming soon until WARD marks them "in"
-  var SHIP = {}; P.forEach(function (p) { if (p.ship) p.opts.forEach(function (o) { SHIP[o[0]] = 1; }); });
-  var optState = function (sku) { return STOCK[sku] === 'out' || (SHIP[sku] && STOCK[sku] !== 'in') ? 'out' : 'in'; };
+  // In stock unless WARD's stock file says "out". (ship: true only changes the wording to "on its way" while it's out.)
+  var optState = function (sku) { return STOCK[sku] === 'out' ? 'out' : 'in'; };
   var state = function (p) {   // out = every option sold out (Coming soon)
     return p.opts.every(function (o) { return optState(o[0]) === 'out'; }) ? 'out' : 'in';
   };
